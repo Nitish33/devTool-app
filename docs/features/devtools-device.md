@@ -4,7 +4,7 @@ Change the device and the app's data without leaving the window.
 
 [← All features](../../README.md#features)
 
-**On this page:** [Device settings](#device-settings) · [Location](#location) · [App data](#app-data) · [Cookies and local storage](#cookies-and-local-storage) · [Deep links](#deep-links) · [Push notifications](#push-notifications) · [Design tools](#design-tools) · [Design overlay](#design-overlay) · [Builds](#builds) · [Data snapshots](#data-snapshots) · [Recording and screenshots](#recording-and-screenshots) · [Permissions](#permissions)
+**On this page:** [Device settings](#device-settings) · [Location](#location) · [App data](#app-data) · [Cookies and local storage](#cookies-and-local-storage) · [Deep links](#deep-links) · [Push notifications](#push-notifications) · [Design tools](#design-tools) · [Design overlay](#design-overlay) · [Builds](#builds) · [Data snapshots](#data-snapshots) · [Camera](#camera) · [Recording and screenshots](#recording-and-screenshots) · [Permissions](#permissions)
 
 ## Device settings
 
@@ -122,6 +122,18 @@ Save an app's data and put it back.
 - **Rename and delete** snapshots
 
 ![The Data snapshots tool with a snapshot](images/data-snapshots.webp)
+
+## Camera
+
+Develop camera features in iOS Simulator without a physical device.
+
+- **Use a photo or video** as your app's camera feed
+- **Add it your way:** drop a file, choose one, or paste an image with ⌘V
+- **Swap saved pictures** with a click; after setup, the app keeps running
+- **Test capture:** take a photo or record a video with your app's own shutter
+- **Front and back cameras** get the same feed
+
+[![A picture used as the camera feed in iOS Simulator](images/camera-injection.webp)](images/camera-injection.mp4)
 
 ## Recording and screenshots
 

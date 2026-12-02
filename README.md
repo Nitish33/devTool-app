@@ -40,6 +40,23 @@ We know this is a rough first step and are working on a properly notarized build
 - macOS 10.15 or later
 - Xcode (for iOS simulators) and/or Android Studio (for emulators), if you plan to use the device tools
 
+## Showcase
+
+### Build and test with your AI agent
+
+An agent builds a shopping screen from a design, then tests its loading, error and retry states with mocked APIs. DevTool records its steps beside the device.
+
+<p align="center"><a href="docs/features/images/ai-agent.mp4"><img src="docs/features/images/ai-agent.webp" alt="An AI agent's steps beside the simulator it is driving" width="720"></a></p>
+<p align="center"><sub><a href="docs/features/images/ai-agent.mp4">Watch the video</a> · <a href="docs/features/agent.md">AI agents (MCP)</a></sub></p>
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><a href="docs/features/images/screen-sharing.mp4"><img src="docs/features/images/screen-sharing.webp" alt="Sharing a simulator screen to a browser"></a><br><sub><b>Share a device screen</b><br>Send a link; watch in any browser, and approve who gets control.<br><a href="docs/features/images/screen-sharing.mp4">Video</a> · <a href="docs/features/agent.md#sharing-a-screen-while-you-are-away">Read more</a></sub></td>
+<td width="33%" align="center" valign="top"><a href="docs/features/images/camera-injection.mp4"><img src="docs/features/images/camera-injection.webp" alt="A picture used as the camera feed in iOS Simulator"></a><br><sub><b>Camera in the Simulator</b><br>Use a photo or video as your app's camera feed.<br><a href="docs/features/images/camera-injection.mp4">Video</a> · <a href="docs/features/devtools-device.md#camera">Read more</a></sub></td>
+<td width="33%" align="center" valign="top"><a href="docs/features/images/mac-storage-cleanup.mp4"><img src="docs/features/images/mac-storage-cleanup.webp" alt="A storage scan showing what fills the disk"></a><br><sub><b>Free up disk space</b><br>One scan found 197 GB that could be cleared without losing anything.<br><a href="docs/features/images/mac-storage-cleanup.mp4">Video</a> · <a href="docs/features/devtools-computer.md#mac-storage">Read more</a></sub></td>
+</tr>
+</table>
+
 ## Open Dev tools
 
 Click the **dT** icon in the macOS menu bar, then choose **Open Dev tools**.
@@ -89,7 +106,7 @@ Click any picture to read more, or pick an area:
 | [Dev tools: your app](docs/features/devtools-app.md) | Navigation · App state · Redux · React Query · Storage · Remote Config · Analytics · State snapshots · Images |
 | [Dev tools: debug and performance](docs/features/devtools-debug.md) | Network · WebView · UI tree · Logs and console · Timers and listeners · React profiling · Performance · Image audit |
 | [AI agents (MCP)](docs/features/agent.md) | Connect an agent · What it can see and do · Captures · Taps that cannot go wrong · Replay without the agent · Control and safety · [Adding test IDs](docs/features/test-ids.md) · [Flows and cassettes](docs/features/flows.md) |
-| [Dev tools: device](docs/features/devtools-device.md) | Device settings · Location · App data · Cookies and local storage · Deep links · Push notifications · Design tools · Design overlay · Builds · Data snapshots · Recording and screenshots · Permissions |
+| [Dev tools: device](docs/features/devtools-device.md) | Device settings · Location · App data · Cookies and local storage · Deep links · Push notifications · Design tools · Design overlay · Builds · Data snapshots · Camera · Recording and screenshots · Permissions |
 | [Dev tools: computer and utilities](docs/features/devtools-computer.md) | Mac storage · Mac permissions · JSON viewer · JSON compare · Base64 · JWT |
 | [Small utilities](docs/features/utilities.md) | Opacity to hex · Color converter · Lorem ipsum |
 | [Requirements and limits](docs/features/requirements.md) | What you need · Good to know |

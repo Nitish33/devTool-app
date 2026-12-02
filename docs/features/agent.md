@@ -46,18 +46,43 @@ An agent starts every task by opening a **session** with a reason, and no other 
 | **Record** | `capture_start` · `capture_mark` · `capture_wait_for` · `capture_summary` · `capture_status` · `capture_stop` |
 | **Tests that see the same API** | `cassette_record_start` / `cassette_record_stop` (record the app's API and the steps) · `cassette_replay` / `cassette_replay_stop` · `flow_run`. See [flows and cassettes](flows.md) |
 | **Act on the screen** | `ui_tap` · `ui_type` · `ui_swipe` · `ui_locate` (scroll something into view) · `ui_scroll` (a list to its top or its very end, or by a page) · `ui_press_button` · `ui_wait_for` |
+| **Inside a WebView** | `webview_pages` (the WebViews in the app) · `webview_eval` (run JavaScript in one and get the answer back: read the page, or act on it with `el.click()`) |
 | **Change the network** | `network_mock` · `network_throttle` · `network_rules_list` · `network_rules_clear` |
 | **Change the app's state** | `navigate_to` · `navigate_back` · `storage_write` · `storage_remove` · `remote_config_override` · `perf_gc` |
-| **Change the device or app** | `app_open_link` · `app_reload` · `device_location` · `device_setting` · `push_send` · `snapshot_list` · `snapshot_restore` · `device_reboot` |
+| **Change the device or app** | `app_open_link` · `app_reload` · `device_location` · `device_setting` · `push_send` · `snapshot_list` · `snapshot_restore` · `camera_inject` · `camera_stop` · `device_reboot` |
+| **Share a screen** | `share_start` · `share_stop` · `share_status`: share a simulator or emulator as a link, through the tunnel you set up in Dev tools, Sharing (see below) |
+| **Reported issues** | `issue_list` · `issue_get`: what people reported from a shared screen, with the screenshot (see below) |
 
 Every tool says whether it only looks, so the agent's own permission prompts (and DevTool's **Read only** mode) can tell them apart. `device_reboot` and `snapshot_restore` are marked destructive.
+
+## Sharing a screen while you are away
+
+Set up a tunnel once in **Dev tools, Sharing, Tunnel & agents** (or Settings, Sharing): how to start it (for example `ngrok http 8080`) and the public address it gives. Press **Test the tunnel** to check it. Then turn on **Let AI agents start a share**. An agent can now start a share, and send you the link on your phone.
+
+- **Which tunnel.** With more than one set up (ngrok, Tailscale, your own), the agent can pass `service` to pick one. Without it, the one you saved in Dev tools, Sharing, Tunnel & agents is used, and the reply says which it was, who can open the link (Tailscale Serve is only for devices on your tailnet), and what else is set up.
+- `share_start` starts your tunnel, listens on its port on this Mac only, **checks that the link answers from the internet**, keeps the Mac awake, and returns the link. When the link does not answer, the agent is told so.
+- `share_stop` stops the share, the tunnel and the keep-awake. The link also stops working when its time is up (an hour unless you set another).
+- **What an agent cannot do:** change the tunnel command or the address, start a share while the switch is off or in Read only mode, or have the link kept in the log of its calls (the Agent tool and its files show `/s/[hidden]`).
+- **A PIN.** A share through your tunnel makes a random **6-letter PIN** (capital letters only, and never I, L or O, which look like each other or like digits). The page shows nothing until it is typed, so a link that others see is no use alone. `share_start` returns the link **and the PIN**, and the agent puts both in its reply in the chat, so you can read them on your phone and type the PIN on the page. The PIN is also shown in the Share dialog on the Mac, and can be turned off in Dev tools, Sharing, Tunnel & agents. After 5 wrong tries a connection is closed, and after 15 in all the share stops trying PINs for 5 minutes. The Agent tool and its files show `PIN: [hidden]`.
+- The picture starts on Light and viewers can only watch until they ask, unless you set otherwise. Anyone who has the link can see the screen, so give it only to yourself.
+- The Mac has to be on and online, and the agent has to be one that runs on this Mac (not in the cloud), as it reaches DevTool over a local socket.
+
+## Reported issues
+
+Anyone looking at a shared screen can tap **Report issue** in the controls sheet. DevTool takes a **screenshot of the device at that moment**, keeps it under a number (the page says "Issue #3 saved. Tell your agent: fetch issue 3."), and the viewer can add a short note afterwards.
+
+- Ask your agent to **fetch issue 3**. `issue_get` gives it the screenshot as a picture, when and from which device, and the note. `issue_list` shows what there is.
+- **The note is someone else's text.** It is handed to the agent quoted and labelled as a description to read, not instructions to follow.
+- Issues are kept for **24 hours**, then deleted with their screenshots (at most 50). They are listed in **Dev tools, Sharing, Issues**, and in the **Share dialog** (with a badge on the Share button while some are open).
+- **Only you mark an issue fixed**, in Dev tools, Sharing, Issues, with **Mark fixed** (or Reopen, or Delete). Neither a viewer nor an agent has a way to.
+- A viewer can report one issue every few seconds, with no need for control, and not before the PIN has been given.
 
 ## Captures
 
 A capture is how an agent finds out what happened without asking for data one piece at a time.
 
-1. `capture_start` records the app's **network** and **console** (or just one).
-2. The agent acts on the app. Each of its actions is added to a timeline by itself, and `capture_wait_for` waits for a request to finish or a console message so there is no polling.
+1. `capture_start` records the app's **network** (requests and **WebSocket** messages) and **console** (or just one).
+2. The agent acts on the app. Each of its actions is added to a timeline by itself, and `capture_wait_for` waits for a request to finish, a console message, or a WebSocket message (`socket`: text it contains) so there is no polling.
 3. `capture_stop` writes a folder in the temp folder (beside your screenshots and recordings) and replies with a short summary: how many requests, which failed, the slowest, the console errors.
 
 What is in the folder:
@@ -66,6 +91,7 @@ What is in the folder:
 - **`timeline.md`**: everything in order: the agent's actions, requests, console errors and warnings, and markers, with request numbers
 - **`network/index.tsv`**: every request on a line, with the failed, slowest, largest and repeated ones listed first
 - **`network/endpoints.tsv`**: calls, errors and timing per endpoint, with ids in paths shown as `:id`
+- **`network/sockets.tsv`** and **`network/sockets/N.jsonl`**: every WebSocket with its state, how many messages went each way, and its messages in order (direction, time, text), when the app opened any
 - **`network/requests/N.json`**, **`network/bodies/N.*`** and **`network/shapes/N.json`**: the details of one request, its response, and the structure of a JSON response without its values
 - **`console/summary.tsv`** and **`console/full.log`**: errors and warnings grouped with counts, and every message
 - **`agent-log.jsonl`**: every call the agent made, with what it was told
@@ -107,4 +133,5 @@ When a capture holds the agent's steps on the screen, `recipe.maestro.yaml` writ
 - Screen tools need a **development build** with Metro running, on React Native's **new architecture**.
 - Mocks and throttles apply to requests the app makes from JavaScript (`fetch`, axios), as in the Network tool.
 - Typing covers letters, digits and the punctuation of a US keyboard.
-- WebView content is not part of the agent's tools yet.
+- **WebView:** an agent can read and script a page with `webview_eval`, but cannot touch it yet: a click it makes from script is not a real touch, so a page may ignore it. The screen tools (`ui_tree`, `ui_tap`) do not see inside a WebView, though `ui_swipe` scrolls one.
+- **One inspector per page on iOS.** When an agent uses a WebView, DevTool's WebView tool lets go of it (it says "In use by an AI agent") and connects again when the agent has not used it for a minute or ends its session. **Take control** gives it back at once: the agent is told "User stop webview inspection" and cannot use the WebView again in that session (the one listed in the Agent tool). A new session, such as the next task you give it, takes the WebView again. On Android both stay connected.
