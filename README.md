@@ -1,14 +1,70 @@
-# DevTool
+<p align="center"><img src="docs/readme/hero.svg" alt="DevTool — field notes from a developer’s day" width="100%"></p>
 
-A native desktop app for managing git worktrees on macOS, with built-in device tools for iOS and Android development (simulators/emulators, logs, network, storage, and more).
+<p align="center"><a href="../../releases/latest"><img src="docs/readme/st-release.svg" alt="Latest release" height="40"></a> <img src="docs/readme/st-macos.svg" alt="macOS 10.15+" height="40"> <img src="docs/readme/st-tauri.svg" alt="Tauri v2" height="40"> <img src="docs/readme/st-agents.svg" alt="Works with AI agents over MCP" height="40"></p>
 
-This repository is the **download and support home** for DevTool. It does not contain the application's source code.
+<p align="center"><b>Worktrees, devices, debugging and every small chore in between,<br>handled from your menu bar.</b></p>
 
-## Download
+<p align="center"><a href="#nb-start"><b>⬇ Install</b></a> &nbsp;·&nbsp; <a href="#nb-day"><b>🗓 A day with it</b></a> &nbsp;·&nbsp; <a href="#nb-tools"><b>✎ Tools I reach for</b></a> &nbsp;·&nbsp; <a href="#nb-all"><b>🧰 The whole toolbox</b></a></p>
 
-Grab the latest `.dmg` from [Releases](../../releases/latest).
 
-Open the `.dmg` and drag DevTool to Applications.
+<p align="center"><sub>This repository is the <b>download and support home</b> for DevTool. It does not contain the application's source code.</sub></p>
+
+<p align="center"><img src="docs/features/images/app-overview.webp" alt="DevTool next to a running simulator" width="820"></p>
+
+<p align="center"><img src="docs/readme/s1.svg" alt="page 1 — Why keep a notebook?" width="100%"></p>
+
+<table>
+<tr>
+<td width="33%" valign="top"><img src="docs/readme/r1.svg" alt="Always at hand: one shortcut opens it, another puts it away. It lives in the menu bar."></td>
+<td width="33%" valign="top"><img src="docs/readme/r2.svg" alt="Stays on your Mac: a native app, not a tab. Your tokens and credentials never leave it."></td>
+<td width="33%" valign="top"><img src="docs/readme/r3.svg" alt="Plays well with others: Jira, GitHub and, if you use an AI agent, it can drive the same device."></td>
+</tr>
+</table>
+
+<p align="center" id="nb-day"><img src="docs/readme/s2.svg" alt="page 2 — A day, hour by hour" width="100%"></p>
+
+<p align="center"><img src="docs/readme/timeline.svg" alt="A day with DevTool: 9:00 pick up a task (worktrees, IDE, Jira). 11:00 see it run (device, state, storage). 14:00 find the culprit (network, Redux, profiler). 16:30 show, don’t tell (record, compare, share). 18:00 hand it off (stability, builds, flows)." width="100%"></p>
+
+<p align="center" id="nb-tools"><img src="docs/readme/s3.svg" alt="page 3 — Things I reach for" width="100%"></p>
+
+<table>
+<tr><td width="25%" valign="top"><a href="docs/tools/network.md"><img src="docs/readme/t-network.svg" alt="Network"></a></td><td width="25%" valign="top"><a href="docs/tools/redux.md"><img src="docs/readme/t-redux.svg" alt="Redux"></a></td><td width="25%" valign="top"><a href="docs/tools/react-profiling.md"><img src="docs/readme/t-profiler.svg" alt="Profiler"></a></td><td width="25%" valign="top"><a href="docs/tools/worktree-list.md"><img src="docs/readme/t-worktrees.svg" alt="Worktrees"></a></td></tr>
+<tr><td width="25%" valign="top"><a href="docs/tools/quick-bar.md"><img src="docs/readme/t-quickbar.svg" alt="Quick bar"></a></td><td width="25%" valign="top"><a href="docs/tools/stability.md"><img src="docs/readme/t-stability.svg" alt="Stability"></a></td><td width="25%" valign="top"><a href="docs/tools/screen-sharing.md"><img src="docs/readme/t-share.svg" alt="Share a screen"></a></td><td width="25%" valign="top"><a href="docs/tools/ui-tree.md"><img src="docs/readme/t-uitree.svg" alt="UI tree"></a></td></tr>
+<tr><td width="25%" valign="top"><a href="docs/tools/mac-storage.md"><img src="docs/readme/t-storage.svg" alt="Mac storage"></a></td><td width="25%" valign="top"><a href="docs/tools/camera.md"><img src="docs/readme/t-camera.svg" alt="Camera"></a></td><td width="25%" valign="top"><a href="docs/tools/design-overlay.md"><img src="docs/readme/t-overlay.svg" alt="Design overlay"></a></td><td width="25%" valign="top"><a href="docs/tools/agent-connect.md"><img src="docs/readme/t-agents.svg" alt="Agents (MCP)"></a></td></tr>
+</table>
+
+<p align="center"><img src="docs/readme/s4.svg" alt="page 4 — Caught on camera" width="100%"></p>
+
+<table>
+<tr>
+<td colspan="2" width="66%" valign="top"><a href="docs/tools/agent-connect.md"><img src="docs/features/images/ai-agent.webp" alt="An AI agent's steps beside the simulator it is driving"></a><br><img src="docs/readme/m-agent.svg" alt="An AI agent builds a screen from a design, then tests loading, error and retry on mocked APIs."></td>
+<td width="33%" valign="top"><a href="docs/tools/screen-sharing.md"><img src="docs/features/images/screen-sharing.webp" alt="Sharing a simulator screen to a browser"></a><br><img src="docs/readme/m-share.svg" alt="Share a device screen: send a link; you approve who steers."></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="docs/tools/camera.md"><img src="docs/features/images/camera-injection.webp" alt="A picture used as the camera feed in iOS Simulator"></a><br><img src="docs/readme/m-camera.svg" alt="Camera in the simulator: a photo or video as the feed."></td>
+<td width="33%" valign="top"><a href="docs/tools/mac-storage.md"><img src="docs/features/images/mac-storage-cleanup.webp" alt="A storage scan showing what fills the disk"></a><br><img src="docs/readme/m-storage.svg" alt="Free up disk space: one scan found 197 GB to clear."></td>
+<td width="33%" valign="top"><a href="docs/tools/design-overlay.md"><img src="docs/features/images/design-overlay-demo.webp" alt="A design laid over the real screen"></a><br><img src="docs/readme/m-overlay.svg" alt="Design overlay: a design over the real screen."></td>
+</tr>
+</table>
+
+<p align="center" id="nb-all"><img src="docs/readme/s5.svg" alt="page 5 — The whole toolbox" width="100%"></p>
+
+Open <kbd>dT</kbd> in the menu bar → **Open Dev tools**, then press <kbd>⌘</kbd><kbd>K</kbd> to search any tool by name. Here is everything, filed by area. Every label links to that tool's page:
+
+<table>
+<tr><td width="50%" valign="top"><img src="docs/readme/idx-head-01.svg" alt="Worktrees" width="100%" align="top"><br><a href="docs/tools/worktree-list.md"><img src="docs/readme/c-worktree-list.svg" alt="worktree list" width="100%" align="top"></a><br><a href="docs/tools/ide-launch.md"><img src="docs/readme/c-ide-launch.svg" alt="IDE launch" width="100%" align="top"></a><br><a href="docs/tools/quick-actions.md"><img src="docs/readme/c-quick-actions.svg" alt="quick actions" width="100%" align="top"></a><br><a href="docs/tools/create-worktree.md"><img src="docs/readme/c-create-worktree.svg" alt="create worktree" width="100%" align="top"></a><br><a href="docs/tools/launch-settings.md"><img src="docs/readme/c-launch-settings.svg" alt="launch settings" width="100%" align="top"></a><br><a href="docs/tools/worktree-deep-links.md"><img src="docs/readme/c-worktree-deep-links.svg" alt="deep links" width="100%" align="top"></a><br><img src="docs/readme/idx-foot-01.svg" alt="" width="100%" align="top"></td><td width="50%" valign="top"><img src="docs/readme/idx-head-02.svg" alt="Projects &amp; integrations" width="100%" align="top"><br><a href="docs/tools/projects.md"><img src="docs/readme/c-projects.svg" alt="projects" width="100%" align="top"></a><br><a href="docs/tools/github.md"><img src="docs/readme/c-github.svg" alt="GitHub" width="100%" align="top"></a><br><a href="docs/tools/jira.md"><img src="docs/readme/c-jira.svg" alt="Jira" width="100%" align="top"></a><br><img src="docs/readme/c-blank.svg" alt="" width="100%" align="top"><br><img src="docs/readme/c-blank.svg" alt="" width="100%" align="top"><br><img src="docs/readme/c-blank.svg" alt="" width="100%" align="top"><br><img src="docs/readme/idx-foot-02.svg" alt="" width="100%" align="top"></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/readme/idx-head-03.svg" alt="Notes &amp; quick links" width="100%" align="top"><br><a href="docs/tools/notes.md"><img src="docs/readme/c-notes.svg" alt="notes" width="100%" align="top"></a><br><a href="docs/tools/tasks.md"><img src="docs/readme/c-tasks.svg" alt="tasks" width="100%" align="top"></a><br><a href="docs/tools/quick-links.md"><img src="docs/readme/c-quick-links.svg" alt="quick links" width="100%" align="top"></a><br><a href="docs/tools/spotlight.md"><img src="docs/readme/c-spotlight.svg" alt="Spotlight" width="100%" align="top"></a><br><img src="docs/readme/idx-foot-03.svg" alt="" width="100%" align="top"></td><td width="50%" valign="top"><img src="docs/readme/idx-head-04.svg" alt="Working with macOS" width="100%" align="top"><br><a href="docs/tools/global-shortcut.md"><img src="docs/readme/c-global-shortcut.svg" alt="global shortcut" width="100%" align="top"></a><br><a href="docs/tools/menu-bar.md"><img src="docs/readme/c-menu-bar.svg" alt="menu bar" width="100%" align="top"></a><br><a href="docs/tools/launch-at-login.md"><img src="docs/readme/c-launch-at-login.svg" alt="launch at login" width="100%" align="top"></a><br><a href="docs/tools/updates.md"><img src="docs/readme/c-updates.svg" alt="updates" width="100%" align="top"></a><br><img src="docs/readme/idx-foot-04.svg" alt="" width="100%" align="top"></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/readme/idx-head-05.svg" alt="Devices" width="100%" align="top"><br><a href="docs/tools/device-list.md"><img src="docs/readme/c-device-list.svg" alt="device list" width="100%" align="top"></a><br><a href="docs/tools/real-phones.md"><img src="docs/readme/c-real-phones.svg" alt="real phones" width="100%" align="top"></a><br><a href="docs/tools/device-notes.md"><img src="docs/readme/c-device-notes.svg" alt="device notes" width="100%" align="top"></a><br><a href="docs/tools/native-logs.md"><img src="docs/readme/c-native-logs.svg" alt="native logs" width="100%" align="top"></a><br><a href="docs/tools/compare.md"><img src="docs/readme/c-compare.svg" alt="compare" width="100%" align="top"></a><br><img src="docs/readme/c-blank.svg" alt="" width="100%" align="top"><br><img src="docs/readme/c-blank.svg" alt="" width="100%" align="top"><br><img src="docs/readme/idx-foot-05.svg" alt="" width="100%" align="top"></td><td width="50%" valign="top"><img src="docs/readme/idx-head-06.svg" alt="Quick bar" width="100%" align="top"><br><a href="docs/tools/quick-bar.md"><img src="docs/readme/c-quick-bar.svg" alt="quick bar" width="100%" align="top"></a><br><a href="docs/tools/screenshot.md"><img src="docs/readme/c-screenshot.svg" alt="screenshot" width="100%" align="top"></a><br><a href="docs/tools/screen-recording.md"><img src="docs/readme/c-screen-recording.svg" alt="screen recording" width="100%" align="top"></a><br><a href="docs/tools/recording-review.md"><img src="docs/readme/c-recording-review.svg" alt="review recording" width="100%" align="top"></a><br><a href="docs/tools/quick-bar-deep-links.md"><img src="docs/readme/c-quick-bar-deep-links.svg" alt="bar deep links" width="100%" align="top"></a><br><a href="docs/tools/android-navigation.md"><img src="docs/readme/c-android-navigation.svg" alt="Android navigation" width="100%" align="top"></a><br><a href="docs/tools/screen-sharing.md"><img src="docs/readme/c-screen-sharing.svg" alt="screen sharing" width="100%" align="top"></a><br><img src="docs/readme/idx-foot-06.svg" alt="" width="100%" align="top"></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/readme/idx-head-07.svg" alt="Your app" width="100%" align="top"><br><a href="docs/tools/navigation.md"><img src="docs/readme/c-navigation.svg" alt="navigation" width="100%" align="top"></a><br><a href="docs/tools/app-state.md"><img src="docs/readme/c-app-state.svg" alt="app state" width="100%" align="top"></a><br><a href="docs/tools/redux.md"><img src="docs/readme/c-redux.svg" alt="Redux" width="100%" align="top"></a><br><a href="docs/tools/react-query.md"><img src="docs/readme/c-react-query.svg" alt="React Query" width="100%" align="top"></a><br><a href="docs/tools/storage.md"><img src="docs/readme/c-storage.svg" alt="storage" width="100%" align="top"></a><br><a href="docs/tools/file-browser.md"><img src="docs/readme/c-file-browser.svg" alt="file browser" width="100%" align="top"></a><br><a href="docs/tools/database-browser.md"><img src="docs/readme/c-database-browser.svg" alt="database" width="100%" align="top"></a><br><a href="docs/tools/remote-config.md"><img src="docs/readme/c-remote-config.svg" alt="Remote Config" width="100%" align="top"></a><br><a href="docs/tools/analytics.md"><img src="docs/readme/c-analytics.svg" alt="analytics" width="100%" align="top"></a><br><a href="docs/tools/state-snapshots.md"><img src="docs/readme/c-state-snapshots.svg" alt="state snapshots" width="100%" align="top"></a><br><a href="docs/tools/images.md"><img src="docs/readme/c-images.svg" alt="images" width="100%" align="top"></a><br><img src="docs/readme/idx-foot-07.svg" alt="" width="100%" align="top"></td><td width="50%" valign="top"><img src="docs/readme/idx-head-08.svg" alt="Debug &amp; performance" width="100%" align="top"><br><a href="docs/tools/network.md"><img src="docs/readme/c-network.svg" alt="network" width="100%" align="top"></a><br><a href="docs/tools/webview.md"><img src="docs/readme/c-webview.svg" alt="WebView" width="100%" align="top"></a><br><a href="docs/tools/ui-tree.md"><img src="docs/readme/c-ui-tree.svg" alt="UI tree" width="100%" align="top"></a><br><a href="docs/tools/logs.md"><img src="docs/readme/c-logs.svg" alt="logs" width="100%" align="top"></a><br><a href="docs/tools/timers.md"><img src="docs/readme/c-timers.svg" alt="timers" width="100%" align="top"></a><br><a href="docs/tools/react-profiling.md"><img src="docs/readme/c-react-profiling.svg" alt="React profiling" width="100%" align="top"></a><br><a href="docs/tools/performance.md"><img src="docs/readme/c-performance.svg" alt="performance" width="100%" align="top"></a><br><a href="docs/tools/image-audit.md"><img src="docs/readme/c-image-audit.svg" alt="image audit" width="100%" align="top"></a><br><img src="docs/readme/c-blank.svg" alt="" width="100%" align="top"><br><img src="docs/readme/c-blank.svg" alt="" width="100%" align="top"><br><img src="docs/readme/c-blank.svg" alt="" width="100%" align="top"><br><img src="docs/readme/idx-foot-08.svg" alt="" width="100%" align="top"></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/readme/idx-head-09.svg" alt="On the device" width="100%" align="top"><br><a href="docs/tools/device-settings.md"><img src="docs/readme/c-device-settings.svg" alt="device settings" width="100%" align="top"></a><br><a href="docs/tools/location.md"><img src="docs/readme/c-location.svg" alt="location" width="100%" align="top"></a><br><a href="docs/tools/permissions.md"><img src="docs/readme/c-permissions.svg" alt="permissions" width="100%" align="top"></a><br><a href="docs/tools/app-data.md"><img src="docs/readme/c-app-data.svg" alt="app data" width="100%" align="top"></a><br><a href="docs/tools/cookies.md"><img src="docs/readme/c-cookies.svg" alt="cookies" width="100%" align="top"></a><br><a href="docs/tools/device-deep-links.md"><img src="docs/readme/c-device-deep-links.svg" alt="deep links" width="100%" align="top"></a><br><a href="docs/tools/push.md"><img src="docs/readme/c-push.svg" alt="push" width="100%" align="top"></a><br><a href="docs/tools/design-overlay.md"><img src="docs/readme/c-design-overlay.svg" alt="design overlay" width="100%" align="top"></a><br><a href="docs/tools/builds.md"><img src="docs/readme/c-builds.svg" alt="builds" width="100%" align="top"></a><br><a href="docs/tools/camera.md"><img src="docs/readme/c-camera.svg" alt="camera" width="100%" align="top"></a><br><a href="docs/tools/data-snapshots.md"><img src="docs/readme/c-data-snapshots.svg" alt="data snapshots" width="100%" align="top"></a><br><a href="docs/tools/device-recording.md"><img src="docs/readme/c-device-recording.svg" alt="recording" width="100%" align="top"></a><br><img src="docs/readme/idx-foot-09.svg" alt="" width="100%" align="top"></td><td width="50%" valign="top"><img src="docs/readme/idx-head-10.svg" alt="With an agent (MCP)" width="100%" align="top"><br><a href="docs/tools/agent-connect.md"><img src="docs/readme/c-agent-connect.svg" alt="connect an agent" width="100%" align="top"></a><br><a href="docs/tools/agent-captures.md"><img src="docs/readme/c-agent-captures.svg" alt="captures" width="100%" align="top"></a><br><a href="docs/tools/test-ids.md"><img src="docs/readme/c-test-ids.svg" alt="test-ID taps" width="100%" align="top"></a><br><a href="docs/tools/flows.md"><img src="docs/readme/c-flows.svg" alt="flows" width="100%" align="top"></a><br><a href="docs/tools/cassettes.md"><img src="docs/readme/c-cassettes.svg" alt="cassettes" width="100%" align="top"></a><br><a href="docs/tools/agent-safety.md"><img src="docs/readme/c-agent-safety.svg" alt="safety" width="100%" align="top"></a><br><img src="docs/readme/c-blank.svg" alt="" width="100%" align="top"><br><img src="docs/readme/c-blank.svg" alt="" width="100%" align="top"><br><img src="docs/readme/c-blank.svg" alt="" width="100%" align="top"><br><img src="docs/readme/c-blank.svg" alt="" width="100%" align="top"><br><img src="docs/readme/c-blank.svg" alt="" width="100%" align="top"><br><img src="docs/readme/c-blank.svg" alt="" width="100%" align="top"><br><img src="docs/readme/idx-foot-10.svg" alt="" width="100%" align="top"></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/readme/idx-head-11.svg" alt="Release" width="100%" align="top"><br><a href="docs/tools/store-pulse.md"><img src="docs/readme/c-store-pulse.svg" alt="Store Pulse" width="100%" align="top"></a><br><a href="docs/tools/stability.md"><img src="docs/readme/c-stability.svg" alt="Stability" width="100%" align="top"></a><br><img src="docs/readme/c-blank.svg" alt="" width="100%" align="top"><br><img src="docs/readme/c-blank.svg" alt="" width="100%" align="top"><br><img src="docs/readme/c-blank.svg" alt="" width="100%" align="top"><br><img src="docs/readme/c-blank.svg" alt="" width="100%" align="top"><br><img src="docs/readme/c-blank.svg" alt="" width="100%" align="top"><br><img src="docs/readme/c-blank.svg" alt="" width="100%" align="top"><br><img src="docs/readme/c-blank.svg" alt="" width="100%" align="top"><br><img src="docs/readme/idx-foot-11.svg" alt="" width="100%" align="top"></td><td width="50%" valign="top"><img src="docs/readme/idx-head-12.svg" alt="Mac &amp; tiny tools" width="100%" align="top"><br><a href="docs/tools/mac-storage.md"><img src="docs/readme/c-mac-storage.svg" alt="Mac storage" width="100%" align="top"></a><br><a href="docs/tools/mac-permissions.md"><img src="docs/readme/c-mac-permissions.svg" alt="Mac permissions" width="100%" align="top"></a><br><a href="docs/tools/json-viewer.md"><img src="docs/readme/c-json-viewer.svg" alt="JSON viewer" width="100%" align="top"></a><br><a href="docs/tools/json-compare.md"><img src="docs/readme/c-json-compare.svg" alt="JSON compare" width="100%" align="top"></a><br><a href="docs/tools/base64.md"><img src="docs/readme/c-base64.svg" alt="Base64" width="100%" align="top"></a><br><a href="docs/tools/jwt.md"><img src="docs/readme/c-jwt.svg" alt="JWT" width="100%" align="top"></a><br><a href="docs/tools/opacity-to-hex.md"><img src="docs/readme/c-opacity-to-hex.svg" alt="opacity → hex" width="100%" align="top"></a><br><a href="docs/tools/color-converter.md"><img src="docs/readme/c-color-converter.svg" alt="colors" width="100%" align="top"></a><br><a href="docs/tools/lorem-ipsum.md"><img src="docs/readme/c-lorem-ipsum.svg" alt="lorem ipsum" width="100%" align="top"></a><br><img src="docs/readme/idx-foot-12.svg" alt="" width="100%" align="top"></td></tr>
+</table>
+
+<p align="center" id="nb-start"><img src="docs/readme/s6.svg" alt="page 6 — Getting started" width="100%"></p>
+
+<p align="center"><img src="docs/readme/install.svg" alt="1. grab the .dmg from Releases. 2. drag DevTool into Applications. 3. click the dT in the menu bar, then Open Dev tools. Needs macOS 10.15+ and Git." width="100%"></p>
+
+<p align="center"><a href="../../releases/latest"><b>⬇ Download the latest .dmg</b></a></p>
 
 <details>
 <summary><b>First launch: macOS says it "could not verify DevTool is free of malware"? Click here.</b></summary>
@@ -40,76 +96,12 @@ We know this is a rough first step and are working on a properly notarized build
 - macOS 10.15 or later
 - Xcode (for iOS simulators) and/or Android Studio (for emulators), if you plan to use the device tools
 
-## Showcase
+> [!TIP]
+> Not sure where something lives? Press <kbd>⌘</kbd><kbd>K</kbd> inside Dev tools and type what you want to do.
 
-### Build and test with your AI agent
+<p align="center"><img src="docs/readme/end.svg" alt="that’s the notebook so far… more pages soon" width="100%"></p>
 
-An agent builds a shopping screen from a design, then tests its loading, error and retry states with mocked APIs. DevTool records its steps beside the device.
-
-<p align="center"><a href="docs/features/images/ai-agent.mp4"><img src="docs/features/images/ai-agent.webp" alt="An AI agent's steps beside the simulator it is driving" width="720"></a></p>
-<p align="center"><sub><a href="docs/features/images/ai-agent.mp4">Watch the video</a> · <a href="docs/features/agent.md">AI agents (MCP)</a></sub></p>
-
-<table>
-<tr>
-<td width="33%" align="center" valign="top"><a href="docs/features/images/screen-sharing.mp4"><img src="docs/features/images/screen-sharing.webp" alt="Sharing a simulator screen to a browser"></a><br><sub><b>Share a device screen</b><br>Send a link; watch in any browser, and approve who gets control.<br><a href="docs/features/images/screen-sharing.mp4">Video</a> · <a href="docs/features/agent.md#sharing-a-screen-while-you-are-away">Read more</a></sub></td>
-<td width="33%" align="center" valign="top"><a href="docs/features/images/camera-injection.mp4"><img src="docs/features/images/camera-injection.webp" alt="A picture used as the camera feed in iOS Simulator"></a><br><sub><b>Camera in the Simulator</b><br>Use a photo or video as your app's camera feed.<br><a href="docs/features/images/camera-injection.mp4">Video</a> · <a href="docs/features/devtools-device.md#camera">Read more</a></sub></td>
-<td width="33%" align="center" valign="top"><a href="docs/features/images/mac-storage-cleanup.mp4"><img src="docs/features/images/mac-storage-cleanup.webp" alt="A storage scan showing what fills the disk"></a><br><sub><b>Free up disk space</b><br>One scan found 197 GB that could be cleared without losing anything.<br><a href="docs/features/images/mac-storage-cleanup.mp4">Video</a> · <a href="docs/features/devtools-computer.md#mac-storage">Read more</a></sub></td>
-</tr>
-</table>
-
-## Open Dev tools
-
-Click the **dT** icon in the macOS menu bar, then choose **Open Dev tools**.
-
-<p align="center"><img src="docs/features/images/menu-bar-icon.png" alt="The dT icon in the macOS menu bar" width="200"></p>
-
-## Features
-
-<p align="center">
-  <img src="docs/features/images/app-overview.webp" alt="DevTool" width="800">
-</p>
-
-DevTool manages Git worktrees, and bundles a toolbox for React Native development on iOS simulators, Android emulators and real phones. Each area below has its own page with details and screenshots.
-
-<table>
-<tr>
-<td width="50%" align="center"><a href="docs/features/worktrees.md#worktree-list"><img src="docs/features/images/worktree-list.webp" alt="Worktrees at a glance"></a><br><sub><b>Worktrees at a glance</b></sub></td>
-<td width="50%" align="center"><a href="docs/features/quick-bar.md#the-bar"><img src="docs/features/images/quick-bar-overview.webp" alt="Quick bar beside the device"></a><br><sub><b>Quick bar beside the device</b></sub></td>
-</tr>
-<tr>
-<td width="50%" align="center"><a href="docs/features/devtools.md#live-device-screen"><img src="docs/features/images/device-screen.webp" alt="Live device and Dev tools"></a><br><sub><b>Live device and Dev tools</b></sub></td>
-<td width="50%" align="center"><a href="docs/features/devtools-debug.md#network"><img src="docs/features/images/network.webp" alt="Network: inspect, throttle, mock"></a><br><sub><b>Network: inspect, throttle, mock</b></sub></td>
-</tr>
-<tr>
-<td width="50%" align="center"><a href="docs/features/devtools-app.md#redux"><img src="docs/features/images/redux.webp" alt="Redux actions and diffs"></a><br><sub><b>Redux actions and diffs</b></sub></td>
-<td width="50%" align="center"><a href="docs/features/devtools-debug.md#react-profiling"><img src="docs/features/images/render-profiler.webp" alt="React render profiling"></a><br><sub><b>React render profiling</b></sub></td>
-</tr>
-<tr>
-<td width="50%" align="center"><a href="docs/features/quick-bar.md#review-a-recording"><img src="docs/features/images/recording-review.webp" alt="Review a screen recording"></a><br><sub><b>Review a screen recording</b></sub></td>
-<td width="50%" align="center"><a href="docs/features/devices.md#compare-window"><img src="docs/features/images/compare.webp" alt="Compare two simulators"></a><br><sub><b>Compare two simulators</b></sub></td>
-</tr>
-</table>
-
-Click any picture to read more, or pick an area:
-
-| Area | What's inside |
-|---|---|
-| [Worktrees](docs/features/worktrees.md) | Worktree list · One-click IDE launch · Search and keyboard navigation · Quick actions on each row · Create a worktree · Create from the clipboard · [Launch settings](docs/features/worktrees.md#launch-settings) · Deep links · Edit and delete |
-| [Projects](docs/features/projects.md) | Add a project · Switch and reorder · Project settings |
-| [GitHub and Jira](docs/features/integrations.md) | GitHub · Jira · Your credentials stay on your Mac |
-| [Settings](docs/features/settings.md) | General · Appearance · IDE · Worktree |
-| [Notes, tasks and quick links](docs/features/notes-tasks-links.md) | Notes · Tasks · Quick links |
-| [Working with macOS](docs/features/system-integration.md) | Spotlight · Global shortcut and menu bar · Launch at login · In-app updates |
-| [Simulators, emulators and real devices](docs/features/devices.md) | Device list · Real phones · Device notes · Native logs window · Compare window |
-| [Quick bar](docs/features/quick-bar.md) | The bar · Screenshot · Screen recording · Review a recording · Deep links on the bar · Android navigation mode |
-| [Dev tools window](docs/features/devtools.md) | Live device screen · Finding and running tools · [Choosing a Metro](docs/features/devtools.md#choosing-a-metro) · Device switcher · Mac usage |
-| [Dev tools: your app](docs/features/devtools-app.md) | Navigation · App state · Redux · React Query · Storage · Remote Config · Analytics · State snapshots · Images |
-| [Dev tools: debug and performance](docs/features/devtools-debug.md) | Network · WebView · UI tree · Logs and console · Timers and listeners · React profiling · Performance · Image audit |
-| [AI agents (MCP)](docs/features/agent.md) | Connect an agent · What it can see and do · Captures · Taps that cannot go wrong · Replay without the agent · Control and safety · [Adding test IDs](docs/features/test-ids.md) · [Flows and cassettes](docs/features/flows.md) |
-| [Dev tools: device](docs/features/devtools-device.md) | Device settings · Location · App data · Cookies and local storage · Deep links · Push notifications · Design tools · Design overlay · Builds · Data snapshots · Camera · Recording and screenshots · Permissions |
-| [Dev tools: computer and utilities](docs/features/devtools-computer.md) | Mac storage · Mac permissions · JSON viewer · JSON compare · Base64 · JWT |
-| [Small utilities](docs/features/utilities.md) | Opacity to hex · Color converter · Lorem ipsum |
-| [Requirements and limits](docs/features/requirements.md) | What you need · Good to know |
+---
 
 ## Reporting issues
 
