@@ -6,8 +6,6 @@ Set up a tunnel once in **Dev tools, Sharing, Tunnel & agents** (or Settings, Sh
 
 [Watch the video](../features/images/screen-sharing.mp4)
 
-**Read more:** [AI agents (MCP)](../features/agent.md#sharing-a-screen-while-you-are-away)
-
 <!-- Add this tool's own screenshot and video here. Suggested files: ../features/images/screen-sharing.webp and screen-sharing.mp4 -->
 
 [← All tools](../../README.md#nb-all)
