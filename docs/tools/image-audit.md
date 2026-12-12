@@ -2,6 +2,8 @@
 
 Find images that waste memory and data.
 
+<p align="center"><img src="../features/images/image-audit-overview.webp" alt="The app on the left and its image audit on the right" width="900"></p>
+
 ## 1. Audit a screen
 
 Click **Image audit** under **Performance** in the sidebar.
