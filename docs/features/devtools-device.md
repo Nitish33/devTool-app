@@ -144,7 +144,7 @@ Everything you captured, in one place.
 
 - **Record the screen** or **take a screenshot** from the tool
 - **Find saved files:** play, review, copy, show in Finder, delete one or all
-- **Mark up screenshots** and **review recordings** (see [Screenshot](../tools/screenshot.md) and [Screen recording](../tools/screen-recording.md#review-a-recording))
+- **Mark up screenshots** and **review recordings** (see [Screenshot](../tools/screenshot.md) and [Screen recording](../tools/screen-recording.md#2-review-a-recording))
 
 ![The Recording and screenshots tool with saved files](images/recording.webp)
 
