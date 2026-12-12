@@ -14,7 +14,7 @@ Every iOS simulator and Android emulator in one place.
 - **Pin** favourites to keep them at the top
 - **Running state** refreshes on its own
 - **Open in Xcode or Android Studio**
-- **Stream logs** and toggle the **quick bar** from each row
+- **Stream logs** from each row
 - **iOS 27 simulators and Xcode 27** are supported
 
 ![The device list with a mix of pinned, running and stopped devices](images/device-list.webp)
