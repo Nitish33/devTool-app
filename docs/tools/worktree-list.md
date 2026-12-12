@@ -69,7 +69,7 @@ Fill in the form and click **Create**.
 - **Open in VS Code after creation:** opens your editor as soon as it's ready
 
 > [!TIP]
-> Copied a Jira key or a pull request link? Press **⌘V** on the **Worktree** tab and the form opens with it filled in.
+> Copied text like `[ABC-123] Add a basket badge`? Press **⌘V** over the window and the form opens with the issue number and description filled in.
 
 ## 5. Launch settings
 

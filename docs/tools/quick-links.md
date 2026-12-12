@@ -1,11 +1,19 @@
 # Quick links
 
-Named links to the pages you open every day.
+As a developer you check the same pages all day: dashboards, App Store Connect, the Play Console, meeting links. Save each one once and it's a click or a Spotlight search away, instead of buried in bookmarks and chat messages.
 
-<p align="center"><img src="../features/images/quick-links.webp" alt="Quick links" width="720"></p>
+<p align="center"><img src="../features/images/quick-links.webp" alt="The Quick links tab and Spotlight with a dev: search" width="720"></p>
 
-**Read more:** [Notes, tasks and quick links](../features/notes-tasks-links.md#quick-links)
+## 1. Save a link
 
-<!-- Add this tool's own screenshot and video here. Suggested files: ../features/images/quick-links.webp and quick-links.mp4 -->
+Open the **Quick links** tab and add a name and the link.
+
+## 2. Open it from the app
+
+Click a link to open it in your browser. You can also copy, edit or delete it, **pin** the ones you use most, and **drag** them into order.
+
+## 3. Open it from Spotlight
+
+Press **⌘Space** and type `dev:`. Your quick links are suggested, so pick one and press **Enter**. Type `dev:` followed by the name, such as `dev:dashboard`, to go straight to it.
 
 [← All tools](../../README.md#nb-all)
