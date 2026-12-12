@@ -18,7 +18,7 @@ Every worktree of the selected project, with its state visible at a glance.
 - **Reorder:** drag rows into the order you want
 - **Refresh:** one button reloads everything; status is read on refresh, with no background polling
 
-![The main window with a project expanded, several worktrees, status chips, and PR and Jira badges visible](images/worktree-list.webp)
+![The main window with two projects, their worktrees and status chips](images/worktree-list.webp)
 
 ## One-click IDE launch
 

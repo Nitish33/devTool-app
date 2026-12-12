@@ -2,8 +2,6 @@
 
 Capture what happened and share it.
 
-<p align="center"><img src="../features/images/recording.webp" alt="The Recording and screenshots tool with saved files" width="900"></p>
-
 ## 1. Record
 
 Click the video button at the top of **Dev tools** to start. While it records, the button turns into a red stop button with a timer. Click it again to stop.

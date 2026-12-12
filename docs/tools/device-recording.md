@@ -2,7 +2,7 @@
 
 Everything you captured, in one place.
 
-<p align="center"><img src="../features/images/recording.webp" alt="Recording and screenshots" width="720"></p>
+<p align="center"><img src="../features/images/recording-saved.webp" alt="Recording and screenshots" width="720"></p>
 
 **Read more:** [Dev tools: device](../features/devtools-device.md#recording-and-screenshots)
 
