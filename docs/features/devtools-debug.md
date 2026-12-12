@@ -4,37 +4,14 @@ Find out what the app is doing, and why it is slow.
 
 [← All features](../../README.md#features)
 
-**On this page:** [Network](#network) · [WebView](#webview) · [UI tree](#ui-tree) · [Logs and console](#logs-and-console) · [Timers and listeners](#timers-and-listeners) · [React profiling](#react-profiling) · [Performance](#performance) · [Image audit](#image-audit)
-
-## Network
-
-Every request the app makes, like Chrome's Network panel.
-
-- **Request list** with name, status, size, time, and a Mock and Throttle column; filter and clear
-- **Details:** headers (request and response), query string, payload, preview, response and timing
-- **Call stack** for each request, with the line opened in your editor
-- **Copy as cURL**
-- **Mock responses:** answer a request with your own status, delay, headers and body; match by method and URL; turn rules on and off; start one from a real response
-- **Mock rules dialog** to manage all your rules in one place
-- **Throttle everything** with a random delay, and **throttle one request** with its own range
-- **Request editor window** for a request's mock and throttle together
-- **See what happened:** which requests were held, for how long, or answered by a mock
-- **Filter by kind** like Chrome's Network panel: Fetch/XHR, Doc, CSS, JS, Font, Img, Media, WS and Other (⌘-click to pick several), plus **Errors** and **Mocked**, each with a count
-- **Reconnects on its own** and puts your mocks and throttles back
-- **Older React Native** (before 0.83), which cannot report its requests to a debugger: they are noted from the app's JavaScript instead (requests made through `fetch` and XHR; images loaded by the native side are not seen)
-
-![The Network tool with a request open](images/network.webp)
-
-![The request editor with a mock response](images/network-mock.webp)
-
-![The throttle setting with a delay range](images/network-throttle.webp)
+**On this page:** [Network](../tools/network.md) · [WebView](#webview) · [UI tree](#ui-tree) · [Logs and console](#logs-and-console) · [Timers and listeners](#timers-and-listeners) · [React profiling](#react-profiling) · [Performance](#performance) · [Image audit](#image-audit)
 
 ## WebView
 
 Debug a WebView inside the app, like Safari's inspector or Chrome's remote debugging, on an iOS simulator or an Android emulator or phone.
 
 - **Console:** what the page logs and throws, and a prompt that runs JavaScript in the page
-- **Network:** the same list as the Network tool, with the same kind filters, details, **mocks and throttles** (for the page's `fetch` and XHR)
+- **Network:** the same list as the [Network tool](../tools/network.md), with the same kind filters, details, **mocks and throttles** (for the page's `fetch` and XHR)
 - **Messages:** every message between the app and the page (`ReactNativeWebView.postMessage` and what the app sends in) as a stack of cards with the JSON opened up, and a way to send one either way
 - **Window:** the page's `window` object as a tree you can open, edit and add to, and scripts you keep, run now, or run on every load
 - **Application:** cookies (add, edit, delete), local and session storage, IndexedDB and caches
