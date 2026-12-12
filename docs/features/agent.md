@@ -42,6 +42,7 @@ An agent starts every task by opening a **session** with a reason, and no other 
 | **Sessions** | `session_start` (with a reason; call it first) · `session_end` |
 | **See** | `devices_list` · `ui_tree` (what is on screen by test ID, label and text, and how much of each is in view) · `screenshot` · `recording_start` / `recording_stop` (the video and a sheet of eight frames from it) · `app_state` (navigation, Redux, Zustand/Jotai/MobX stores, with what changed since the last read) |
 | **Look inside the app** (React Native, dev build) | `navigation_routes` · `analytics_events` (what the analytics SDKs sent) · `redux_actions` (the dispatched actions, and what one changed) · `query_state` (React Query: problems first) · `storage_read` (AsyncStorage and MMKV) · `remote_config_read` · `inspect_element` (the components, props, style and source behind a view) · `logs_read` · `timers_report` (timers and listeners that look like leaks) · `perf_status` (memory, startup, JS thread frame rate) · `image_audit` (oversized and blurry images) · `state_snapshot_take` / `state_snapshot_compare` |
+| **App databases** (the `data` group) | `db_list` (the app's SQLite databases, WatermelonDB and WebView storage included, then the tables and columns of one) · `db_query` (one read-only statement) · `db_write` (one statement that changes data; it cannot be undone). A result over 30 rows or 4 KB is not handed to the agent: it is written to a file in the temp folder, and the agent gets the row count, size and path |
 | **Profile renders** | `profile_start` · `profile_stop`: which components rendered, how long they took, and which rendered with nothing new to show, with the props that keep changing |
 | **Record** | `capture_start` · `capture_mark` · `capture_wait_for` · `capture_summary` · `capture_status` · `capture_stop` |
 | **Tests that see the same API** | `cassette_record_start` / `cassette_record_stop` (record the app's API and the steps) · `cassette_replay` / `cassette_replay_stop` · `flow_run`. See [flows and cassettes](flows.md) |
@@ -53,7 +54,7 @@ An agent starts every task by opening a **session** with a reason, and no other 
 | **Share a screen** | `share_start` · `share_stop` · `share_status`: share a simulator or emulator as a link, through the tunnel you set up in Dev tools, Sharing (see below) |
 | **Reported issues** | `issue_list` · `issue_get`: what people reported from a shared screen, with the screenshot (see below) |
 
-Every tool says whether it only looks, so the agent's own permission prompts (and DevTool's **Read only** mode) can tell them apart. `device_reboot` and `snapshot_restore` are marked destructive.
+Every tool says whether it only looks, so the agent's own permission prompts (and DevTool's **Read only** mode) can tell them apart. `device_reboot`, `snapshot_restore` and `db_write` are marked destructive.
 
 ## Sharing a screen while you are away
 

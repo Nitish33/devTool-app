@@ -77,7 +77,10 @@ Check the screen against the design.
 
 - **Alignment guides:** click a ruler to add one, drag it, and hold Shift to see spacing between guides; choose the color
 - **Color picker:** pick any pixel on the device screen; recent colors with copy
-- **Inspect:** click any element to see its component chain, dimensions, style and props; **open its source** in your editor; copy each section as JSON
+- **Inspect:** click any element to see its component chain, dimensions, style and props; **open its source** in your editor; copy each section as JSON. Turn it on from the toolbar or with ⌘⇧C. It can pick elements inside a Modal
+- **Elements:** the app's components as a tree, down to the screen in front
+- **Edit live:** change an element's style values and props and the app updates at once. Changes last until you reload or the parent renders again
+- **Images:** for an image, find its cached file and open it in the File browser, or find it in the Image audit
 - **Design overlay:** lay a screenshot of the design over the device screen
 
 ![The device with alignment guides](images/design-tools.webp)

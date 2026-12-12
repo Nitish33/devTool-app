@@ -4,7 +4,7 @@ See inside a running React Native app. Each tool appears only when the project u
 
 [← All features](../../README.md#features)
 
-**On this page:** [Navigation](#navigation) · [App state](#app-state) · [Redux](#redux) · [React Query](#react-query) · [Storage](#storage) · [Remote Config](#remote-config) · [Analytics](#analytics) · [State snapshots](#state-snapshots) · [Images](#images)
+**On this page:** [Navigation](#navigation) · [App state](#app-state) · [Redux](#redux) · [React Query](#react-query) · [Storage](#storage) · [File browser](#file-browser) · [Database browser](#database-browser) · [Remote Config](#remote-config) · [Analytics](#analytics) · [State snapshots](#state-snapshots) · [Images](#images)
 
 ## Navigation
 
@@ -75,6 +75,42 @@ MMKV and AsyncStorage, live.
 - **Live:** values refresh as the app changes them
 
 ![The Storage tool with a key being edited](images/storage.webp)
+
+## File browser
+
+The files of the app you are developing, on the simulator. It opens the app running in a development build first (Metro tells it which one). Metro is not needed to browse: without it, the app you looked at last opens, or you pick one from the installed apps. The files are read directly from the simulator.
+
+- **Not running in dev mode:** the files stay browsable. The page shows an app picker with a note that the app isn't running in dev mode, and opens the running app by itself once it starts. With no app opened before, it asks you to pick one or to start Metro and the app. **Look again** checks right away, and it checks every few seconds anyway
+- **Browse** the app's data and its app groups
+- **Thumbnails** of image files in the list, including cached images with no file extension
+- **Sort** by name, date modified or size. A folder shows the total size of its files and the date the newest one changed
+- **Preview** text, JSON and images, the tables of a database and the keys of a preference file
+- **Pull, push or drop** files, make folders, rename and delete
+- **Changes are final:** nothing is kept of what was there before. Pull a file first to keep a copy
+
+## Database browser
+
+The SQLite databases of the app you are developing, on the simulator, and any SQLite file on your Mac. It opens the app running in a development build first (Metro tells it which one). Without Metro, the app you looked at last opens, or you pick one from the installed apps.
+
+- **SQLite:** tables, views and their structure, rows with sort and filter, and cells you can edit, add and delete
+- **Long values:** a text too long to edit opens to be read from its start, and the whole of it saves to a file
+- **Table:** the size of every row, sort by size or any column, and columns you can resize, hide and pin
+- **Row details:** one row with all its columns listed, JSON laid out and timestamps shown as dates
+- **Right-click a value:** copy it or its row (JSON or `INSERT`), show the rows that share it, set it to NULL or delete the row
+- **Watch:** the table is read again as the app writes, with changed and new values marked (iOS simulator)
+- **Query help:** table and column names offered as you type, and queries saved by name
+- **Keyboard:** move between cells with the arrows, copy with ⌘C, and pick a range of rows with Shift to copy, export or delete
+- **Related rows:** follow a foreign key or a WatermelonDB `_id` to its row, see the tables that point back, and return
+- **Explain:** how SQLite would run a query, with a warning when it reads a whole table
+- **Files on your Mac:** open any SQLite file from **Open database**, or drop it on the window. No simulator is needed
+- **Export:** a database as one SQLite file or all its tables as JSON, from its **⋯** or a right click, and a single table as CSV or JSON
+- **Large tables:** go to the first, last or any row by its number
+- **WebView storage:** `localStorage` listed by website, with its values shown as text
+- **Queries:** read only until you turn on **Allow writes**, with history and export to CSV or JSON
+- **WatermelonDB:** an edit can mark the record, so the next sync sends it
+- **Replace with file:** put any SQLite file in the place of an app’s database, from its **⋯**. The app is restarted
+- **Changes are final:** no backup is made. **Export database…** first to keep a copy
+- **Not opened:** encrypted databases, Realm and the keychain
 
 ## Remote Config
 
