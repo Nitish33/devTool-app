@@ -2,37 +2,68 @@
 
 Small things you reach for all day, one click away.
 
-[← All features](../../README.md#features)
+**On this page:** [Notes](#notes) · [Tasks](#tasks) · [Quick links](#quick-links)
 
 ## Notes
 
-Snippets you copy again and again.
+Your go-to place to jot something down: a command, a test account, a link, or an error you want to come back to. It stays one click away, ready to copy.
 
-- **Add:** type and press Enter, or **paste anywhere in the app** and the clipboard becomes a note
-- **Click to copy** a note
-- **Edit, delete and pin** notes; pinned ones stay at the top
-- **Drag to reorder**
+<p align="center"><img src="images/notes.webp" alt="The Notes tab with several notes, one pinned" width="720"></p>
 
-![The Notes tab with several notes, one pinned](images/notes.webp)
+### Write a note
+
+Open the **Notes** tab, type, and press **Enter**.
+
+### Or just paste
+
+Copy any text, then press **⌘V** anywhere over the DevTool window. It's saved as a note, and the **Notes** tab opens.
+
+> [!NOTE]
+> Pasting into a text field works as usual. Text like `[ABC-123] description` opens the new worktree form instead.
+
+### Use it again
+
+- **Click** a note to copy it
+- **Pin** the ones you use most, so they stay at the top
+- **Edit** or **delete** a note from its row, and **drag** notes to reorder them
 
 ## Tasks
 
-A tiny to-do list.
+A small to-do list for the things you mustn't forget while you work: a fix to come back to, a pull request to review, a build to share. It sits next to your worktrees, so there's no other app to open.
 
-- **Two groups:** To do and Done
-- **Tick** a task to move it between groups
-- **Click to edit**, delete from the row
-- **Spotlight:** type `dev:task` and press Enter to open the tab with the input ready
+<p align="center"><img src="images/tasks.webp" alt="The Tasks tab with the To do and Done groups" width="720"></p>
 
-![The Tasks tab with both groups filled](images/tasks.webp)
+### Add a task
+
+Open the **Tasks** tab, type, and press **Enter**.
+
+> [!TIP]
+> From anywhere on your Mac, search **Spotlight** for `dev:task` and press **Enter**. The tab opens, ready for you to type.
+
+### Tick it off
+
+Click the circle next to a task to move it from **To do** to **Done**. Click it again to bring it back.
+
+### Change or remove it
+
+Click a task's text to edit it, or delete it from its row.
 
 ## Quick links
 
-Named links to the pages you open every day.
+As a developer you check the same pages all day: dashboards, App Store Connect, the Play Console, meeting links. Save each one once and it's a click or a Spotlight search away, instead of buried in bookmarks and chat messages.
 
-- **Add** a name and a link, **pin**, copy, edit and delete, and **drag to reorder**
-- **Open** in your browser with one click
-- **Spotlight:** type `dev:<name>` and press Enter to open one
-- **Safe:** `file:`, `javascript:`, `data:`, `vbscript:` and `blob:` links are blocked
+<p align="center"><img src="images/quick-links.webp" alt="The Quick links tab and Spotlight with a dev: search" width="720"></p>
 
-![The Quick links tab and Spotlight with a dev: query](images/quick-links.webp)
+### Save a link
+
+Open the **Quick links** tab and add a name and the link.
+
+### Open it from the app
+
+Click a link to open it in your browser. You can also copy, edit or delete it, **pin** the ones you use most, and **drag** them into order.
+
+### Open it from Spotlight
+
+Press **⌘Space** and type `dev:`. Your quick links are suggested, so pick one and press **Enter**. Type `dev:` followed by the name, such as `dev:dashboard`, to go straight to it.
+
+[← All tools](../../README.md#nb-all)
