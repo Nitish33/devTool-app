@@ -71,4 +71,16 @@ Fill in the form and click **Create**.
 > [!TIP]
 > Copied a Jira key or a pull request link? Press **⌘V** on the **Worktree** tab and the form opens with it filled in.
 
+## 5. Launch settings
+
+Some projects need setting up before they start, such as the right Node version. Set it once: point at a worktree and click the **gear**.
+
+<p align="center"><img src="../features/images/worktree-launch-settings.webp" alt="The Launch settings page of a worktree" width="600"></p>
+
+- **Before launching:** commands that run first, one per line, such as `nvm use 22`
+- **Start**, **Android Studio** and **Xcode:** replace what each button does
+- **Metro port:** choose a fixed port. Otherwise it's 8081, or the next free one
+
+Leave a field empty to use the project's setting. **Use default** clears one field, and **Reset all** clears the page.
+
 [← All tools](../../README.md#nb-all)
