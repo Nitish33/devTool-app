@@ -1,12 +1,14 @@
 # Images
 
-Find the heavy images in your app, make the missing 1x and 2x files, and shrink them, without leaving DevTool.
+Image optimizer for React Native projects.
+
+Find the heavy images in your app, make the missing 1x and 2x files, and shrink them, without leaving Sidekito.
 
 ---
 
 ## 1. See your images
 
-Open **Dev tools → App → Images** with your app running. Every image your code imports is listed with its folder, size and the sizes it has: **1x**, **2x** and **3x**.
+Open **Sidekito → App → Images** with your app running. Every image your code imports is listed with its folder, size and the sizes it has: **1x**, **2x** and **3x**.
 
 <p align="center"><img src="../features/images/images.webp" alt="The Images tool listing the app's images, with the sidebar entry, the filter and sort controls and Scan again highlighted" width="900"></p>
 
@@ -18,7 +20,7 @@ Open **Dev tools → App → Images** with your app running. Every image your co
 
 ## 2. Make 1x, 2x and 3x
 
-React Native picks the file that fits the screen, so a smaller phone doesn't have to load your biggest image. Click an image and DevTool makes the sizes you're missing from the large one.
+React Native picks the file that fits the screen, so a smaller phone doesn't have to load your biggest image. Click an image and Sidekito makes the sizes you're missing from the large one.
 
 <p align="center"><img src="../features/images/images-variants.webp" alt="The 3x file and the 1x and 2x made from it, with their sizes, and the size choice and save button highlighted" width="460"></p>
 

@@ -1,8 +1,8 @@
-# Dev tools: computer and utilities
+# Sidekito window: computer and utilities
 
-About your Mac, and small tools for everyday data.
+Mac tools and small utilities for React Native developers.
 
-[← All features](../../README.md#features)
+[← All features](../../README.md#nb-all)
 
 **On this page:** [Mac storage](#mac-storage) · [Mac permissions](#mac-permissions) · [JSON viewer](#json-viewer) · [JSON compare](#json-compare) · [Base64](#base64) · [JWT](#jwt)
 
@@ -20,7 +20,7 @@ Find what fills your disk and clear it safely.
 
 ## Mac permissions
 
-The macOS permissions DevTool needs.
+The macOS permissions Sidekito needs.
 
 - **Status of each:** allowed, not allowed, or not checked, and what it is for
 - **Allow all** in one click

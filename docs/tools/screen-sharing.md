@@ -1,6 +1,8 @@
 # Screen sharing
 
-Show your simulator or emulator to anyone with a browser: your own phone, a teammate, a client. They don't need to install DevTool.
+Screen sharing for React Native development.
+
+Show your simulator or emulator to anyone with a browser: your own phone, a teammate, a client. They don't need to install Sidekito.
 
 <p align="center"><a href="../features/images/screen-sharing.mp4"><img src="../features/images/screen-sharing-poster.webp" alt="Play the video: a simulator on the Mac and the same screen shared to a browser" width="640"></a></p>
 
@@ -12,7 +14,7 @@ Show your simulator or emulator to anyone with a browser: your own phone, a team
 
 ## 1. Start a share
 
-Click the share button at the top of **Dev tools**, then **Start sharing**. You get a link and a QR code.
+Click the share button at the top of the **Sidekito** window, then **Start sharing**. You get a link and a QR code.
 
 <table align="center">
 <tr>
@@ -47,7 +49,7 @@ The defaults are fine for a quick look. Open **Options** to change them.
 
 **This network** is for people on your Wi-Fi. There's nothing to set up.
 
-**Internet** is for everyone else. It goes through a tunnel, which you set up once in **Dev tools → Sharing → Tunnel & agents**:
+**Internet** is for everyone else. It goes through a tunnel, which you set up once in **Sidekito → Sharing → Tunnel & agents**:
 
 | Tunnel | What you need |
 | --- | --- |
@@ -70,7 +72,7 @@ From the browser, they can:
 - **Report issue** to send you a screenshot and a note
 
 > [!NOTE]
-> On your own network, an emulator's link may say "not private" the first time. That's expected: DevTool made the certificate itself.
+> On your own network, an emulator's link may say "not private" the first time. That's expected: Sidekito made the certificate itself.
 
 ## 5. Hand over control
 
@@ -99,14 +101,14 @@ Away from your Mac? Your agent can start the share and send you the link.
 2. Keep the [MCP server](../features/agent.md#connect-an-agent) on, and not in **Read only** mode
 3. Ask:
 
-> Use DevTool MCP to share the simulator and send me the link.
+> Use Sidekito MCP to share the simulator and send me the link.
 
 ### An idea on an evening walk
 
 I love an evening walk, and that's usually when an idea pops into my head. I don't wait until I'm back at my desk:
 
 1. I open the Claude app on my phone and join the Claude Code session on my Mac with [Remote Control](https://code.claude.com/docs/en/remote-control)
-2. I ask: *"Use DevTool MCP to share the simulator and let me control it. Send me the link."*
+2. I ask: *"Use Sidekito MCP to share the simulator and let me control it. Send me the link."*
 3. I open the link, type the PIN, and there's my app
 4. I describe the idea. Claude changes the code and the app updates while I watch
 5. I try it, say what's off, and we go again
@@ -114,6 +116,6 @@ I love an evening walk, and that's usually when an idea pops into my head. I don
 By the time I'm home, the idea is already working.
 
 > [!TIP]
-> Before you head out, leave your Mac awake with DevTool, Metro, the simulator and your Claude Code session running. And set up a [tunnel](#3-share-over-wi-fi-or-the-internet), so the link works away from home.
+> Before you head out, leave your Mac awake with Sidekito, Metro, the simulator and your Claude Code session running. And set up a [tunnel](#3-share-over-wi-fi-or-the-internet), so the link works away from home.
 
 [← All tools](../../README.md#nb-all)

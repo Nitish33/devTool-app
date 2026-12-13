@@ -1,5 +1,7 @@
 # Inspect
 
+Element inspector for React Native apps: props and styles, editable live.
+
 Click any element of your running app on the device preview and see what it is: its component chain, size, style and props. Edit style and props to try a change before touching code, and open the element's source in your editor.
 
 ## 1. Starting Inspect mode
@@ -105,7 +107,7 @@ A dot marks each value you changed. Use the undo icon on a row to restore that v
 
 Changes are temporary and don't touch your source code. They last until the app reloads or the screen draws the element again.
 
-**Read more:** [Dev tools: device](../features/devtools-device.md#design-tools)
+**Read more:** [Sidekito window: device](../features/devtools-device.md#design-tools)
 
 <!-- Add this tool's own screenshot and video here. Suggested files: ../features/images/inspect.webp and inspect.mp4 -->
 

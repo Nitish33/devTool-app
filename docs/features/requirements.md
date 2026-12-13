@@ -1,14 +1,14 @@
 # Requirements and limits
 
-What DevTool needs to do its job.
+What Sidekito, the React Native debugger for macOS, needs to do its job.
 
-[← All features](../../README.md#features)
+[← All features](../../README.md#nb-all)
 
 ## What you need
 
 Before you start.
 
-- **macOS 10.15 or later**, and **Git** installed
+- **A Mac with Apple Silicon and macOS 11 or later**, and **Git** installed
 - **iOS simulators:** Xcode
 - **Android emulators and phones:** `adb` from the Android SDK platform-tools
 - **React Native tools** (navigation, Redux, storage, network and so on): a development build with Metro running and the app connected. They change nothing in your project

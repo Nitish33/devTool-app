@@ -1,12 +1,12 @@
 # Screen recording
 
-Capture what happened and share it.
+Screen recording for React Native apps: capture what happened and share it.
 
 ## 1. Record
 
-Click the video button at the top of **Dev tools** to start. While it records, the button turns into a red stop button with a timer. Click it again to stop.
+Click the video button at the top of the **Sidekito** window to start. While it records, the button turns into a red stop button with a timer. Click it again to stop.
 
-<p align="center"><img src="../features/images/recording-button.webp" alt="The video button highlighted in the Dev tools toolbar" width="420"></p>
+<p align="center"><img src="../features/images/recording-button.webp" alt="The video button highlighted in the Sidekito toolbar" width="420"></p>
 
 > [!TIP]
 > **A ready-made prompt that points to the video is copied to your clipboard.**
@@ -52,9 +52,9 @@ Please analyze this mobile app issue. I went through a screen recording and pick
 the moments that matter. Each frame below is an image of the screen at that moment,
 with my marks drawn on it where I made some.
 
-Video recording: …/devtool-recordings/recording.mp4
+Video recording: …/sidekito-recordings/recording.mp4
 App logs from around those moments: …/review/logs.txt
-All app logs: …/devtool-recording-logs/recording.log
+All app logs: …/sidekito-recording-logs/recording.log
 
 The moments, in the order they happened:
 1. At 0:07.312 in the video: Arrow icon should point down

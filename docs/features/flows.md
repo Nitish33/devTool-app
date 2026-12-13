@@ -1,11 +1,13 @@
 # Flows and cassettes: tests that always see the same API
 
-UI tests break when the backend changes underneath them. DevTool fixes that by **recording the app's API once** and **replaying it** every time a test runs, so the same taps always meet the same data. The recording is a **cassette**; the steps are a **flow**. Neither needs an AI agent to run.
+Repeatable React Native tests with recorded API responses.
+
+UI tests break when the backend changes underneath them. Sidekito fixes that by **recording the app's API once** and **replaying it** every time a test runs, so the same taps always meet the same data. The recording is a **cassette**; the steps are a **flow**. Neither needs an AI agent to run.
 
 ```
 record once (you, or an agent)      run as often as you like
 ─────────────────────────────       ──────────────────────────────────
-use the app, real server            DevTool --run checkout.flow.json
+use the app, real server            Sidekito --run checkout.flow.json
    ↓                                   ↓ replays checkout.cassette.json
 checkout.cassette.json  (the API)       ↓ does the steps, waits for the app
 checkout.flow.json      (the steps)     ↓ checks what the flow expects
@@ -24,16 +26,16 @@ Ask your agent (it needs the [MCP server](agent.md)) to record the use case, or 
 
 ## Run it, with no agent
 
-From the app: the **Agent** tool has a **Flows** card that lists the flows in `~/.devtool/flows` and `~/.devtool/cassettes`, newest first. **Run** a flow there and see the pass or fail and the report in place; the folder icon opens the folder. From a terminal:
+From the app: the **Agent** tool has a **Flows** card that lists the flows in `~/.sidekito/flows` and `~/.sidekito/cassettes`, newest first. **Run** a flow there and see the pass or fail and the report in place; the folder icon opens the folder. From a terminal:
 
 ```
-DevTool --run checkout.flow.json            # DevTool must be running, with a simulator or emulator
-DevTool --run checkout.flow.json --device "iPhone 16 Pro" --strict all
+Sidekito --run checkout.flow.json            # Sidekito must be running, with a simulator or emulator
+Sidekito --run checkout.flow.json --device "iPhone 16 Pro" --strict all
 ```
 
 Exit code: **0** the flow passed, **1** it failed, **2** it could not be run. The report lists every step with the time it took. When a step fails you also get the screen as it was and a screenshot. Agents can run the same thing with `flow_run`. The run appears in the Agent tool as a session.
 
-What DevTool does for you while it runs:
+What Sidekito does for you while it runs:
 
 - **Starts from the same place.** The app is reloaded first (`"reload": false` to skip), and the cassette starts from its first answer.
 - **Waits for the app.** A step that taps or types waits until React has not changed the screen for 150 ms (a touch that comes while the app is still rendering is lost), tries again for up to 8 seconds if the element is not ready, and after it waits for the requests it started to finish. You do not write waits.
@@ -44,7 +46,7 @@ What DevTool does for you while it runs:
 
 ```json
 {
-  "format": "devtool-flow/1",
+  "format": "sidekito-flow/1",
   "name": "browse users",
   "cassette": "users.cassette.json",
   "steps": [
@@ -89,7 +91,7 @@ The same request made again gets the **next recorded answer** (the second `GET /
 ## Limits
 
 - **Requests made from JavaScript** (`fetch`, axios, XMLHttpRequest). A native SDK's own calls are not covered; the review says so.
-- A **development build** with Metro, on a simulator or emulator, with DevTool running. It is not a release-build or headless runner.
+- A **development build** with Metro, on a simulator or emulator, with Sidekito running. It is not a release-build or headless runner.
 - Recorded responses **go stale** as the real API changes. Record again when it does; the review and the refused-request report tell you where.
 - **Tokens**: a JWT or `expires_at` in a recorded response is moved ten years on, so an old login does not log the replay out. Time itself is not frozen: an app that checks the device clock against a server date can still disagree.
 - Responses larger than 400 kB and binary ones are not kept.

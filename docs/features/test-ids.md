@@ -1,8 +1,10 @@
 # Adding test IDs
 
+Test IDs in React Native: how agents and tests find a view.
+
 A test ID is the name an agent, or a test, uses to find a view. Give the views that matter one and they can be found, scrolled to and tapped without guessing from their position or wording.
 
-[← All features](../../README.md#features) · [AI agents](agent.md)
+[← All features](../../README.md#nb-all) · [AI agents](agent.md)
 
 **On this page:** [Add one](#add-one) · [Names that last](#names-that-last) · [Lists](#lists) · [See what has one](#see-what-has-one) · [When there is none](#when-there-is-none)
 
@@ -43,7 +45,7 @@ A long list only has the rows near the screen mounted. An agent asking for `orde
 
 ## See what has one
 
-Open **Dev tools → Debug → UI tree**. It lists the views on the screen by test ID, label and text, with how much of each is in view. **No test ID** lists everything that can be pressed but has none: that is your to-do list. Each row has buttons to scroll to it and to tap it, which is exactly what an agent does.
+Open **Sidekito → Debug → UI tree**. It lists the views on the screen by test ID, label and text, with how much of each is in view. **No test ID** lists everything that can be pressed but has none: that is your to-do list. Each row has buttons to scroll to it and to tap it, which is exactly what an agent does.
 
 ## When there is none
 

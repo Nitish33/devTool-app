@@ -1,8 +1,8 @@
 # Small utilities
 
-Quick converters for design and copywriting.
+Small utilities for React Native developers: quick converters for design and copywriting.
 
-[← All features](../../README.md#features)
+[← All features](../../README.md#nb-all)
 
 ## Opacity to hex
 

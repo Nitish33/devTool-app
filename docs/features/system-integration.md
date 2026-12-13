@@ -1,14 +1,14 @@
 # Working with macOS
 
-DevTool behaves like a Mac app.
+Sidekito, the React Native debugger, behaves like a Mac app.
 
-[← All features](../../README.md#features)
+[← All features](../../README.md#nb-all)
 
 **On this page:** [Spotlight](#spotlight) · [Global shortcut and menu bar](#global-shortcut-and-menu-bar) · [Launch at login](#launch-at-login) · [In-app updates](#in-app-updates)
 
 ## Spotlight
 
-Reach DevTool from anywhere.
+Reach Sidekito from anywhere.
 
 - **`dev:<link name>`** opens a quick link
 - **`dev:task`** opens the Tasks tab with a new task ready

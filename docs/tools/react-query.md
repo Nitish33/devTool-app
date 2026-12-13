@@ -1,6 +1,6 @@
 # React Query
 
-See your app's TanStack Query cache as it changes.
+React Query inspector for React Native apps: see your TanStack Query cache as it changes.
 
 <p align="center"><img src="../features/images/react-query.webp" alt="The app on the left and its React Query cache on the right" width="900"></p>
 
@@ -65,7 +65,7 @@ The buttons above the tabs change the query in your running app.
 
 For example, **Show loading** puts your app's spinner on screen. Click **Restore** to go back.
 
-<p align="center"><img src="../features/images/react-query-loading.webp" alt="The app showing a spinner while DevTool forces the query to load" width="900"></p>
+<p align="center"><img src="../features/images/react-query-loading.webp" alt="The app showing a spinner while Sidekito forces the query to load" width="900"></p>
 
 ## 4. Find out why something fetched
 
@@ -82,6 +82,6 @@ Click a row to see when it happened, how long it took and why.
 
 ---
 
-**Read more:** [Dev tools: your app](../features/devtools-app.md#react-query)
+**Read more:** [Sidekito window: your app](../features/devtools-app.md#react-query)
 
 [← All tools](../../README.md#nb-all)

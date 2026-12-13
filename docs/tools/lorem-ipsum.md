@@ -1,6 +1,6 @@
 # Lorem ipsum
 
-Placeholder text of the right length.
+Lorem ipsum generator for React Native screens: placeholder text of the right length.
 
 <p align="center"><img src="../features/images/lorem-ipsum.webp" alt="Lorem ipsum" width="720"></p>
 

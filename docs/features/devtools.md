@@ -1,12 +1,14 @@
-# Dev tools window
+# Sidekito window
+
+The Sidekito window is the app's React Native debugger.
 
 One window per device: its live screen on the left and a sidebar of tools on the right.
 
-**To open it:** click the **dT** icon in the macOS menu bar, then choose **Open Dev tools**.
+**To open it:** click the Sidekito icon in the macOS menu bar, then choose **Open Sidekito**.
 
-<p><img src="images/menu-bar-icon.png" alt="The dT icon in the macOS menu bar" width="200"></p>
+<p><img src="images/menu-bar-icon.png" alt="The Sidekito icon in the macOS menu bar" width="200"></p>
 
-[← All features](../../README.md#features)
+[← All features](../../README.md#nb-all)
 
 **On this page:** [Live device screen](#live-device-screen) · [Finding and running tools](#finding-and-running-tools) · [Choosing a Metro](#choosing-a-metro) · [Device switcher](#device-switcher) · [Mac usage](#mac-usage)
 
@@ -24,7 +26,7 @@ Use the device from the window, and see how it performs.
 - **Drop or paste an image** on the window to compress it, mark it up, or make its sizes
 - **Real iPhones:** the screen can't be streamed, but the tools still work on them
 
-![The Dev tools window with the device on the left and a tool open on the right](images/device-screen.webp)
+![The Sidekito window with the device on the left and a tool open on the right](images/device-screen.webp)
 
 ![The resolution, frame rate and quality menus and the FPS strip](images/preview-settings.webp)
 
@@ -44,7 +46,7 @@ Dozens of tools, easy to reach.
 
 With several projects or branches running, each has its own Metro. The picker at the right of the header lists them all, as `:port · folder · device`.
 
-- **You choose, DevTool never switches for you.** The choice is remembered. With two or more Metros and no choice yet, the picker asks you to select one
+- **You choose, Sidekito never switches for you.** The choice is remembered. With two or more Metros and no choice yet, the picker asks you to select one
 - **The app follows your pick.** Choosing a Metro points the app on this device at it and reloads: on an iOS simulator through the app's bundler setting (what *Configure Bundler* in the dev menu does), on Android through `adb reverse`. A **Point app at :port** button appears when the app is on a different Metro than the one chosen
 - **Tools stay with the app.** Debugging sessions connect to the Metro the app is actually on, and your pick decides which one the header and the tool list describe
 - Not supported: real iPhones (change the bundler address in the dev menu), and Android apps that reach Metro by an address other than `localhost`
@@ -63,7 +65,7 @@ Change device without closing the window.
 
 ## Mac usage
 
-See what DevTool costs your Mac.
+See what Sidekito costs your Mac.
 
 - **Memory and CPU** of the app, its windows, the screen preview, logs and recording, and the emulator or simulator
 - **Measures only while open**, so it never wakes your Mac in the background

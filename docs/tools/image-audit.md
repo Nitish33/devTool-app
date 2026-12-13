@@ -1,6 +1,6 @@
 # Image audit
 
-Find images that waste memory and data.
+Image audit for React Native apps: find images that waste memory and data.
 
 <p align="center"><img src="../features/images/image-audit-overview.webp" alt="The app on the left and its image audit on the right" width="900"></p>
 
@@ -79,7 +79,7 @@ Then act on it:
 
 In this example the link ends in `w=720&h=720`, so asking for a smaller size fixes it. The image is shown twice, so use the size the bigger view needs.
 
-**Read more:** [Dev tools: debug and performance](../features/devtools-debug.md#image-audit)
+**Read more:** [Sidekito window: debug and performance](../features/devtools-debug.md#image-audit)
 
 <!-- Add this tool's own screenshot and video here. Suggested files: ../features/images/image-audit.webp and image-audit.mp4 -->
 

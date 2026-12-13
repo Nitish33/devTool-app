@@ -1,5 +1,7 @@
 # Worktree list
 
+Git worktree list for React Native projects and any other repository.
+
 All your worktrees in one window, grouped by project, so you can see where you left work.
 
 <p align="center"><img src="../features/images/worktree-list.webp" alt="Two projects with their worktrees, each showing its branch, folder, size and Git status" width="720"></p>

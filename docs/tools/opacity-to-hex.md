@@ -1,6 +1,6 @@
 # Opacity to hex
 
-Turn 0 to 1 into the alpha value.
+Opacity to hex for React Native colors: turn 0 to 1 into the alpha value.
 
 <p align="center"><img src="../features/images/opacity-to-hex.webp" alt="Opacity to hex" width="720"></p>
 

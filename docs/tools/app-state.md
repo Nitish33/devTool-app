@@ -1,5 +1,7 @@
 # App state
 
+State viewer for React Native apps: Zustand, Jotai, MobX and React Context.
+
 See what your app is holding in **Zustand**, **Jotai**, **MobX** and **React Context**, and watch it change as you use the app. There's nothing to add to your code.
 
 <p align="center"><a href="../features/images/app-state.mp4"><img src="../features/images/app-state-poster.webp" alt="Play the video: tapping in the app while App state updates beside it" width="720"></a></p>
@@ -10,7 +12,7 @@ See what your app is holding in **Zustand**, **Jotai**, **MobX** and **React Con
 
 ## 1. Find your store
 
-Open **Dev tools → App → App state** with your app running. Every store, atom and observable is listed with its file, and the one that just changed moves to the top.
+Open **Sidekito → App → App state** with your app running. Every store, atom and observable is listed with its file, and the one that just changed moves to the top.
 
 <p align="center"><img src="../features/images/app-state.webp" alt="The App state tool, with the sidebar entry, the library filters and the Value and Changes switch highlighted" width="900"></p>
 

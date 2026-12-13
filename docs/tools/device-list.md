@@ -1,6 +1,8 @@
 # Device list
 
-Every iOS simulator, Android emulator and paired phone in one list. Click the device button at the top of **Dev tools** to open it.
+Device list for React Native development: simulators, emulators and phones.
+
+Every iOS simulator, Android emulator and paired phone in one list. Click the device button at the top of the **Sidekito** window to open it.
 
 <p align="center"><img src="../features/images/device-picker.webp" alt="The device list with arrows pointing to the tabs, running devices, pinned devices, notes, and the pin, start, stop and refresh buttons" width="900"></p>
 

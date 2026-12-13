@@ -1,14 +1,14 @@
 # Screenshot
 
-One click, ready to paste.
+Screenshots of your React Native app: one click, ready to paste.
 
 <p align="center"><img src="../features/images/screenshot-overview.webp" alt="A screenshot with marks on it, next to the app it was taken from" width="900"></p>
 
 ## 1. Take a screenshot
 
-Click the camera button at the top of **Dev tools**. The screenshot is on your clipboard, ready to paste.
+Click the camera button at the top of the **Sidekito** window. The screenshot is on your clipboard, ready to paste.
 
-<p align="center"><img src="../features/images/screenshot-button.webp" alt="The camera button highlighted in the Dev tools toolbar" width="420"></p>
+<p align="center"><img src="../features/images/screenshot-button.webp" alt="The camera button highlighted in the Sidekito toolbar" width="420"></p>
 
 ## 2. Check it and add marks
 

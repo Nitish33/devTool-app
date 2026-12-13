@@ -1,6 +1,6 @@
 # Network
 
-Every request the app makes, like Chrome's Network panel.
+Network inspector for React Native apps, with mocks and throttling: requests listed like Chrome's Network panel.
 
 <p align="center"><img src="../features/images/network.webp" alt="The app on the left and its requests in the Network tool on the right" width="900"></p>
 

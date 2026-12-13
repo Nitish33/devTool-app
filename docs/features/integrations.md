@@ -1,8 +1,8 @@
 # GitHub and Jira
 
-See pull request and issue state next to your worktrees.
+GitHub and Jira for React Native projects: see pull request and issue state next to your worktrees.
 
-[← All features](../../README.md#features)
+[← All features](../../README.md#nb-all)
 
 ## GitHub
 

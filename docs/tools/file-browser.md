@@ -1,5 +1,7 @@
 # File browser
 
+File browser for React Native apps.
+
 Look through the files of the app you are developing, right on the simulator: preview them, copy them out, or put new ones in.
 
 ## 1. Open the File browser
@@ -72,7 +74,7 @@ The tree updates at once. Folders that lost files show how much smaller they are
 
 <p align="center"><img src="../features/images/file-browser-deleted.webp" alt="The tree after deleting a file, with the −66.5 KB figures highlighted" width="636"></p>
 
-**Read more:** [Dev tools: your app](../features/devtools-app.md#file-browser)
+**Read more:** [Sidekito window: your app](../features/devtools-app.md#file-browser)
 
 <!-- Add this tool's own screenshot and video here. Suggested files: ../features/images/file-browser.webp and file-browser.mp4 -->
 

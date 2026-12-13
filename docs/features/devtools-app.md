@@ -1,8 +1,8 @@
-# Dev tools: your app
+# Sidekito window: your app
 
 See inside a running React Native app. Each tool appears only when the project uses the library it reads.
 
-[← All features](../../README.md#features)
+[← All features](../../README.md#nb-all)
 
 **On this page:** [Navigation](#navigation) · [App state](#app-state) · [Redux](#redux) · [React Query](#react-query) · [Storage](#storage) · [File browser](#file-browser) · [Database browser](#database-browser) · [Remote Config](#remote-config) · [Analytics](#analytics) · [State snapshots](#state-snapshots) · [Images](#images)
 

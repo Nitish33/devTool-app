@@ -1,5 +1,7 @@
 # Redux
 
+Redux debugger for React Native apps.
+
 See every action your app sends, and exactly what each one changed. It works with Redux Toolkit, and there's nothing to add to your code.
 
 <p align="center"><a href="../features/images/redux.mp4"><img src="../features/images/redux-poster.webp" alt="Play the video: tapping in the app while actions arrive in the Redux tool" width="720"></a></p>
@@ -10,7 +12,7 @@ See every action your app sends, and exactly what each one changed. It works wit
 
 ## 1. Watch the actions
 
-Open **Dev tools → App → Redux** with your app running. Actions are listed in order, with the time since the one before.
+Open **Sidekito → App → Redux** with your app running. Actions are listed in order, with the time since the one before.
 
 - **Filter actions** to find one by name
 - Hide the actions that changed nothing, pause, or clear the list with the buttons beside the filter

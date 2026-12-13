@@ -1,8 +1,8 @@
 # Simulators, emulators and real devices
 
-Start and manage your test devices from one list.
+Simulators, emulators and real devices for React Native development, started and managed from one list.
 
-[← All features](../../README.md#features)
+[← All features](../../README.md#nb-all)
 
 **On this page:** [Device list](#device-list) · [Real phones](#real-phones) · [Device notes](#device-notes) · [Native logs window](#native-logs-window) · [Compare window](#compare-window)
 

@@ -1,6 +1,6 @@
 # Color converter
 
-Hex and RGB both ways.
+Color converter for React Native styles: hex and RGB both ways.
 
 <p align="center"><img src="../features/images/color-converter.webp" alt="Color converter" width="720"></p>
 

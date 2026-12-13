@@ -1,8 +1,8 @@
-# Dev tools: device
+# Sidekito window: device
 
-Change the device and the app's data without leaving the window.
+Device tools for React Native apps: change the device and the app's data without leaving the window.
 
-[← All features](../../README.md#features)
+[← All features](../../README.md#nb-all)
 
 **On this page:** [Device settings](#device-settings) · [Location](#location) · [App data](#app-data) · [Cookies and local storage](#cookies-and-local-storage) · [Deep links](#deep-links) · [Push notifications](#push-notifications) · [Design tools](#design-tools) · [Design overlay](#design-overlay) · [Builds](#builds) · [Data snapshots](#data-snapshots) · [Camera](#camera) · [Recording and screenshots](#recording-and-screenshots) · [Permissions](#permissions)
 

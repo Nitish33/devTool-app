@@ -1,6 +1,6 @@
 # Notes, tasks and quick links
 
-Small things you reach for all day, one click away.
+Notes, tasks and quick links for React Native developers, one click away.
 
 **On this page:** [Notes](#notes) · [Tasks](#tasks) · [Quick links](#quick-links)
 
@@ -16,7 +16,7 @@ Open the **Notes** tab, type, and press **Enter**.
 
 ### Or just paste
 
-Copy any text, then press **⌘V** anywhere over the DevTool window. It's saved as a note, and the **Notes** tab opens.
+Copy any text, then press **⌘V** anywhere over the Sidekito window. It's saved as a note, and the **Notes** tab opens.
 
 > [!NOTE]
 > Pasting into a text field works as usual. Text like `[ABC-123] description` opens the new worktree form instead.

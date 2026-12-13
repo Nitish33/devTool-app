@@ -1,8 +1,8 @@
-# Dev tools: debug and performance
+# Sidekito window: debug and performance
 
-Find out what the app is doing, and why it is slow.
+Debugging and performance tools for React Native apps: find out what the app is doing, and why it is slow.
 
-[← All features](../../README.md#features)
+[← All features](../../README.md#nb-all)
 
 **On this page:** [Network](../tools/network.md) · [WebView](#webview) · [UI tree](#ui-tree) · [Logs and console](#logs-and-console) · [Timers and listeners](#timers-and-listeners) · [React profiling](#react-profiling) · [Performance](#performance) · [Image audit](#image-audit)
 

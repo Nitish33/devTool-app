@@ -1,8 +1,8 @@
 # Worktrees
 
-Create, open and clean up Git worktrees without leaving the app.
+Git worktrees for React Native projects: create, open and clean them up without leaving the app.
 
-[← All features](../../README.md#features)
+[← All features](../../README.md#nb-all)
 
 **On this page:** [Worktree list](#worktree-list) · [One-click IDE launch](#one-click-ide-launch) · [Search and keyboard navigation](#search-and-keyboard-navigation) · [Quick actions on each row](#quick-actions-on-each-row) · [Create a worktree](#create-a-worktree) · [Create from the clipboard](#create-from-the-clipboard) · [Deep links](#deep-links) · [Edit and delete](#edit-and-delete)
 
@@ -83,7 +83,7 @@ Start new work in its own folder in a few fields.
 
 ## Create from the clipboard
 
-Paste something you already have and let DevTool read the branch name from it.
+Paste something you already have and let Sidekito read the branch name from it.
 
 - **Jira issue keys** such as `ABC-1234`
 - **GitHub pull request URLs**
@@ -96,11 +96,11 @@ Paste something you already have and let DevTool read the branch name from it.
 
 Create a worktree from outside the app.
 
-- **`devtool://` links** open the create form from other tools, scripts or a browser
+- **`sidekito://` links** open the create form from other tools, scripts or a browser
 - **Branch parameter** to pre-fill the branch
 - Useful for a button in a ticket, a chat bot or a shell alias
 
-![A terminal or browser running a devtool:// link next to the create form it opened](images/deep-links.webp)
+![A terminal or browser running a sidekito:// link next to the create form it opened](images/deep-links.webp)
 
 ## Edit and delete
 

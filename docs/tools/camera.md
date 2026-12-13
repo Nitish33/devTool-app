@@ -1,5 +1,7 @@
 # Camera
 
+Simulator camera for React Native apps: use a photo or video as the feed.
+
 A simulator has no camera. Give it a picture or a video, and your app sees it as the real thing.
 
 <p align="center"><img src="../features/images/camera-feed.webp" alt="An app's camera screen showing a forest video as the camera feed" width="280"></p>
@@ -37,7 +39,7 @@ To add your own, open the **Camera** tool. Drop an image or a video there, click
 - **Remove the camera** takes it away again
 
 > [!NOTE]
-> Only an app opened from DevTool gets the camera. If you open it from the home screen, the camera is gone.
+> Only an app opened from Sidekito gets the camera. If you open it from the home screen, the camera is gone.
 
 **On an Android emulator**, the picture goes on a wall in its virtual scene instead. Set the back camera to **Virtual Scene** in the emulator's settings, and the Camera tool explains how to walk up to it.
 

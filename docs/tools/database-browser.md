@@ -1,5 +1,7 @@
 # Database
 
+SQLite database browser for React Native apps.
+
 See your app's SQLite data while you build it, and change it when you need to. You can also open any SQLite file from your Mac.
 
 ## 1. Open the Database browser
@@ -98,7 +100,7 @@ Click **…** next to a database.
 - **Export all tables as JSON** gives you the data as JSON
 - **Replace with file** puts a database from your Mac in its place, handy for testing with another set of data. This can't be undone, so export a copy first
 
-**Read more:** [Dev tools: your app](../features/devtools-app.md#database-browser)
+**Read more:** [Sidekito window: your app](../features/devtools-app.md#database-browser)
 
 <!-- Add this tool's own screenshot and video here. Suggested files: ../features/images/database-browser.webp and database-browser.mp4 -->
 
