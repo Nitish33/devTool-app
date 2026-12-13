@@ -6,7 +6,7 @@ Keep several repositories in one place.
 
 ## Add a project
 
-Point DevTool at a repository.
+Point TapBento at a repository.
 
 - **Browse** to a Git repository, or type its path
 - **Name** it, and set its **default base branch**
@@ -20,7 +20,7 @@ Move between projects quickly.
 
 - **Expand or collapse** each project in the list
 - **Drag** projects into your preferred order
-- DevTool **remembers** the last project you used
+- TapBento **remembers** the last project you used
 
 ![Two or more projects in the list, one being dragged](images/switch-projects.webp)
 
@@ -31,6 +31,6 @@ Per-project choices.
 - **Name, path and default base branch**
 - **Editor override:** open this project in a different editor from your default
 - **Launch defaults:** the *before launching* lines and the Start, Android Studio and Xcode commands for every worktree of the project. A worktree can override them with its gear icon (see [Launch settings](worktrees.md#launch-settings))
-- **Danger zone:** remove the project from DevTool. Your repository is never deleted
+- **Danger zone:** remove the project from TapBento. Your repository is never deleted
 
 ![The Project Settings page including the IDE override and the danger zone](images/project-settings.webp)

@@ -1,4 +1,16 @@
-<p align="center"><img src="docs/readme/hero.svg" alt="DevTool — field notes from a developer’s day" width="100%"></p>
+# <img src="docs/readme/icon.png" alt="" width="48" align="top"> TapBento
+
+**Every React Native tool, one tap away.**
+
+TapBento is a macOS menu bar toolkit for React Native, with network, state, device and release tools in one box.
+
+Debugging a React Native app means juggling React DevTools, adb, Xcode and a pile of scripts. TapBento packs it all into one box in your menu bar. Inspect network calls and Redux, fake the camera, location and push notifications, record the screen and keep an eye on store reviews, on simulators, emulators and real Android phones. Your AI coding agent can use all of it too, through MCP.
+
+It works with the iOS Simulator, the Android emulator and real Android devices, and includes a network inspector, Redux and React Query tools and an MCP server for agents.
+
+**[⬇ Download the latest .dmg](../../releases/latest)** for Apple Silicon Macs. The build is not notarized yet, so read the [first launch note](#nb-start) before opening it.
+
+<p align="center"><img src="docs/readme/hero.svg" alt="TapBento — field notes from a developer’s day" width="100%"></p>
 
 <p align="center"><a href="../../releases/latest"><img src="docs/readme/st-release.svg" alt="Latest release" height="40"></a> <img src="docs/readme/st-macos.svg" alt="macOS 10.15+" height="40"> <img src="docs/readme/st-tauri.svg" alt="Tauri v2" height="40"> <img src="docs/readme/st-agents.svg" alt="Works with AI agents over MCP" height="40"></p>
 
@@ -7,9 +19,9 @@
 <p align="center"><a href="#nb-start"><b>⬇ Install</b></a> &nbsp;·&nbsp; <a href="#nb-day"><b>🗓 A day with it</b></a> &nbsp;·&nbsp; <a href="#nb-tools"><b>✎ Tools I reach for</b></a> &nbsp;·&nbsp; <a href="#nb-all"><b>🧰 The whole toolbox</b></a></p>
 
 
-<p align="center"><sub>This repository is the <b>download and support home</b> for DevTool. It does not contain the application's source code.</sub></p>
+<p align="center"><sub>This repository is the <b>download and support home</b> for TapBento. It does not contain the application's source code.</sub></p>
 
-<p align="center"><img src="docs/features/images/app-overview.webp" alt="DevTool next to a running simulator" width="820"></p>
+<p align="center"><img src="docs/features/images/app-overview.webp" alt="TapBento next to a running simulator" width="820"></p>
 
 <p align="center"><img src="docs/readme/s1.svg" alt="page 1 — Why keep a notebook?" width="100%"></p>
 
@@ -23,7 +35,7 @@
 
 <p align="center" id="nb-day"><img src="docs/readme/s2.svg" alt="page 2 — A day, hour by hour" width="100%"></p>
 
-<p align="center"><img src="docs/readme/timeline.svg" alt="A day with DevTool: 9:00 pick up a task (worktrees, IDE, Jira). 11:00 see it run (device, state, storage). 14:00 find the culprit (network, Redux, profiler). 16:30 show, don’t tell (record, compare, share). 18:00 hand it off (stability, builds, flows)." width="100%"></p>
+<p align="center"><img src="docs/readme/timeline.svg" alt="A day with TapBento: 9:00 pick up a task (worktrees, IDE, Jira). 11:00 see it run (device, state, storage). 14:00 find the culprit (network, Redux, profiler). 16:30 show, don’t tell (record, compare, share). 18:00 hand it off (stability, builds, flows)." width="100%"></p>
 
 <p align="center" id="nb-tools"><img src="docs/readme/s3.svg" alt="page 3 — Things I reach for" width="100%"></p>
 
@@ -49,7 +61,7 @@
 
 <p align="center" id="nb-all"><img src="docs/readme/s5.svg" alt="page 5 — The whole toolbox" width="100%"></p>
 
-Open <kbd>dT</kbd> in the menu bar → **Open Dev tools**, then press <kbd>⌘</kbd><kbd>K</kbd> to search any tool by name. Here is everything, filed by area. Every label links to that tool's page:
+Click the TapBento icon in the menu bar → **Open Dev tools**, then press <kbd>⌘</kbd><kbd>K</kbd> to search any tool by name. Here is everything, filed by area. Every label links to that tool's page:
 
 <table>
 <tr><td width="50%" valign="top"><img src="docs/readme/idx-head-01.svg" alt="Worktrees" width="100%" align="top"><br><a href="docs/tools/worktree-list.md"><img src="docs/readme/c-worktree-list.svg" alt="worktree list" width="100%" align="top"></a><br><a href="docs/tools/worktree-list.md#3-act-on-a-worktree"><img src="docs/readme/c-quick-actions.svg" alt="quick actions" width="100%" align="top"></a><br><a href="docs/tools/worktree-list.md#4-create-a-worktree"><img src="docs/readme/c-create-worktree.svg" alt="create worktree" width="100%" align="top"></a><br><a href="docs/tools/worktree-list.md#5-launch-settings"><img src="docs/readme/c-launch-settings.svg" alt="launch settings" width="100%" align="top"></a><br><img src="docs/readme/idx-foot-01.svg" alt="" width="100%" align="top"></td><td width="50%" valign="top"><img src="docs/readme/idx-head-02.svg" alt="Notes &amp; quick links" width="100%" align="top"><br><a href="docs/features/notes-tasks-links.md#notes"><img src="docs/readme/c-notes.svg" alt="notes" width="100%" align="top"></a><br><a href="docs/features/notes-tasks-links.md#tasks"><img src="docs/readme/c-tasks.svg" alt="tasks" width="100%" align="top"></a><br><a href="docs/features/notes-tasks-links.md#quick-links"><img src="docs/readme/c-quick-links.svg" alt="quick links" width="100%" align="top"></a><br><img src="docs/readme/c-blank.svg" alt="" width="100%" align="top"><br><img src="docs/readme/idx-foot-02.svg" alt="" width="100%" align="top"></td></tr>
@@ -61,22 +73,22 @@ Open <kbd>dT</kbd> in the menu bar → **Open Dev tools**, then press <kbd>⌘</
 
 <p align="center" id="nb-start"><img src="docs/readme/s6.svg" alt="page 6 — Getting started" width="100%"></p>
 
-<p align="center"><img src="docs/readme/install.svg" alt="1. grab the .dmg from Releases. 2. drag DevTool into Applications. 3. click the dT in the menu bar, then Open Dev tools. Needs macOS 10.15+ and Git." width="100%"></p>
+<p align="center"><img src="docs/readme/install.svg" alt="1. grab the .dmg from Releases. 2. drag TapBento into Applications. 3. click the TapBento icon in the menu bar, then Open Dev tools. Needs macOS 10.15+ and Git." width="100%"></p>
 
 <p align="center"><a href="../../releases/latest"><b>⬇ Download the latest .dmg</b></a></p>
 
 <details>
-<summary><b>First launch: macOS says it "could not verify DevTool is free of malware"? Click here.</b></summary>
+<summary><b>First launch: macOS says it "could not verify TapBento is free of malware"? Click here.</b></summary>
 
-This build isn't notarized by Apple yet, so macOS will refuse to open it and say it "could not verify DevTool is free of malware" — and **the usual fixes (double-click, right-click → Open, or Settings → Privacy & Security → Open Anyway) will not work for this particular warning.** That only works for a different, less strict category of unsigned app.
+This build isn't notarized by Apple yet, so macOS will refuse to open it and say it "could not verify TapBento is free of malware" — and **the usual fixes (double-click, right-click → Open, or Settings → Privacy & Security → Open Anyway) will not work for this particular warning.** That only works for a different, less strict category of unsigned app.
 
-To open it anyway, once DevTool is in your Applications folder, run this once in Terminal:
+To open it anyway, once TapBento is in your Applications folder, run this once in Terminal:
 
 ```bash
-xattr -cr /Applications/DevTool.app
+xattr -cr /Applications/TapBento.app
 ```
 
-(The app is always named `DevTool.app` there, with no version number, even though the `.dmg` you downloaded has one.)
+(The app is always named `TapBento.app` there, with no version number, even though the `.dmg` you downloaded has one.)
 
 **Haven't dragged it to Applications yet?** Clear it on the `.dmg` itself first, before opening it:
 
@@ -92,7 +104,7 @@ We know this is a rough first step and are working on a properly notarized build
 
 ### Requirements
 
-- macOS 10.15 or later
+- A Mac with Apple Silicon, macOS 10.15 or later
 - Xcode (for iOS simulators) and/or Android Studio (for emulators), if you plan to use the device tools
 
 > [!TIP]
@@ -110,11 +122,11 @@ Before filing, please check [existing issues](../../issues) first.
 
 ## What's collected
 
-DevTool sends anonymous, aggregate usage statistics (which features are used, app and OS version) and crash reports, to help us fix problems and prioritize what to build next. No file paths, repository names, branch names, credentials, or file contents are ever collected. See [NOTICE.md](NOTICE.md) for details.
+TapBento sends anonymous, aggregate usage statistics (which features are used, app and OS version) and crash reports, to help us fix problems and prioritize what to build next. No file paths, repository names, branch names, credentials, or file contents are ever collected. See [NOTICE.md](NOTICE.md) for details.
 
 ## License
 
-DevTool is proprietary, closed-source software. See [LICENSE.md](LICENSE.md) for the terms under which it is distributed. The source code is not published, and reverse engineering is prohibited except where applicable law gives you that right despite this restriction.
+TapBento is proprietary, closed-source software. See [LICENSE.md](LICENSE.md) for the terms under which it is distributed. The source code is not published, and reverse engineering is prohibited except where applicable law gives you that right despite this restriction.
 
 ## Support
 

@@ -23,9 +23,9 @@ Ask your coding agent to test your app. It taps through screens, checks what hap
 
 1. Open **Dev tools → Debug → Agent** and turn on **MCP server**.
 2. Copy the command shown and run it, or add the JSON to your agent's settings.
-3. Keep DevTool running.
+3. Keep TapBento running.
 
-<p align="center"><img src="images/agent-connect-server.webp" alt="The MCP server switch and the command that adds DevTool to Claude Code" width="900"></p>
+<p align="center"><img src="images/agent-connect-server.webp" alt="The MCP server switch and the command that adds TapBento to Claude Code" width="900"></p>
 
 The server is off until you turn it on. It only works on your Mac: nothing goes over the network.
 
@@ -33,13 +33,13 @@ The server is off until you turn it on. It only works on your Mac: nothing goes 
 
 ## 2. Ask it to do something
 
-Ask in your agent's chat. Start with **Use DevTool MCP**, so the agent knows to use it:
+Ask in your agent's chat. Start with **Use TapBento MCP**, so the agent knows to use it:
 
-> Use DevTool MCP to make the movie API return a 500, then check that Retry works.
+> Use TapBento MCP to make the movie API return a 500, then check that Retry works.
 
-> Use DevTool MCP to find out why the home screen fetches twice.
+> Use TapBento MCP to find out why the home screen fetches twice.
 
-> Use DevTool MCP to add three todos, complete one and delete one.
+> Use TapBento MCP to add three todos, complete one and delete one.
 
 <a id="sessions"></a>
 
@@ -61,7 +61,7 @@ Sessions and their videos are kept for one day, up to 50 sessions.
 
 - An agent must open a session with a reason before any other tool works
 - It closes the session with a line on how it went
-- A session with no call for a minute shows as **idle**. After 5 minutes DevTool ends it
+- A session with no call for a minute shows as **idle**. After 5 minutes TapBento ends it
 - Calls made outside a session are refused and listed under **Calls outside a session**
 
 </details>
@@ -94,7 +94,7 @@ Sessions and their videos are kept for one day, up to 50 sessions.
 
 The agent can record a feature as a short video that explains itself, ready to send to your team or client.
 
-> Use DevTool MCP to create a demo of the Ember app.
+> Use TapBento MCP to create a demo of the Ember app.
 
 This is the video it made:
 
@@ -134,7 +134,7 @@ This is the video it made:
 | --- | --- | --- |
 | `session_start` | Opens a task, with the reason for it. Nothing else works until it has. | You see "Reproduce the checkout crash" above every step that follows. |
 | `session_end` | Closes the task with a line on how it went. | Read "Retry works, mock removed" without going through each call. |
-| `guide` | Gives the agent DevTool's own tips and examples. | It is unsure how to handle a permission popup. |
+| `guide` | Gives the agent TapBento's own tips and examples. | It is unsure how to handle a permission popup. |
 | `devices_list` | Lists simulators, emulators and phones, and which are running. | Run the same check on iOS and then Android. |
 
 </details>
@@ -351,7 +351,7 @@ A capture ends after 10 minutes unless the agent asks for longer (up to 30).
 
 ## Taps that cannot go wrong
 
-Before the agent taps something, DevTool finds it, scrolls it into view and checks that nothing covers it. If the tap can't reach it, nothing is tapped and the agent is told why. See [adding test IDs](test-ids.md).
+Before the agent taps something, TapBento finds it, scrolls it into view and checks that nothing covers it. If the tap can't reach it, nothing is tapped and the agent is told why. See [adding test IDs](test-ids.md).
 
 ## Limits
 

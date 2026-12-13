@@ -1,10 +1,10 @@
-# DevTool End-User License Agreement
+# TapBento End-User License Agreement
 
 **This is a template. Have it reviewed by a lawyer licensed where you and your users are, before publishing — this is not legal advice.**
 
 Copyright © 2026 Nitish Prasad ("Licensor"). All rights reserved.
 
-This End-User License Agreement ("Agreement") governs your use of the DevTool application ("Software"). By downloading, installing, or using the Software, you agree to be bound by this Agreement. If you do not agree, do not install or use the Software.
+This End-User License Agreement ("Agreement") governs your use of the TapBento application ("Software"). By downloading, installing, or using the Software, you agree to be bound by this Agreement. If you do not agree, do not install or use the Software.
 
 ## 1. License grant
 

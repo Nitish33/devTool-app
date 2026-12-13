@@ -2,9 +2,9 @@
 
 One window per device: its live screen on the left and a sidebar of tools on the right.
 
-**To open it:** click the **dT** icon in the macOS menu bar, then choose **Open Dev tools**.
+**To open it:** click the TapBento icon in the macOS menu bar, then choose **Open Dev tools**.
 
-<p><img src="images/menu-bar-icon.png" alt="The dT icon in the macOS menu bar" width="200"></p>
+<p><img src="images/menu-bar-icon.png" alt="The TapBento icon in the macOS menu bar" width="200"></p>
 
 [← All features](../../README.md#features)
 
@@ -44,7 +44,7 @@ Dozens of tools, easy to reach.
 
 With several projects or branches running, each has its own Metro. The picker at the right of the header lists them all, as `:port · folder · device`.
 
-- **You choose, DevTool never switches for you.** The choice is remembered. With two or more Metros and no choice yet, the picker asks you to select one
+- **You choose, TapBento never switches for you.** The choice is remembered. With two or more Metros and no choice yet, the picker asks you to select one
 - **The app follows your pick.** Choosing a Metro points the app on this device at it and reloads: on an iOS simulator through the app's bundler setting (what *Configure Bundler* in the dev menu does), on Android through `adb reverse`. A **Point app at :port** button appears when the app is on a different Metro than the one chosen
 - **Tools stay with the app.** Debugging sessions connect to the Metro the app is actually on, and your pick decides which one the header and the tool list describe
 - Not supported: real iPhones (change the bundler address in the dev menu), and Android apps that reach Metro by an address other than `localhost`
@@ -63,7 +63,7 @@ Change device without closing the window.
 
 ## Mac usage
 
-See what DevTool costs your Mac.
+See what TapBento costs your Mac.
 
 - **Memory and CPU** of the app, its windows, the screen preview, logs and recording, and the emulator or simulator
 - **Measures only while open**, so it never wakes your Mac in the background

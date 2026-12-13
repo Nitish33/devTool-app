@@ -1,6 +1,6 @@
 # Requirements and limits
 
-What DevTool needs to do its job.
+What TapBento needs to do its job.
 
 [← All features](../../README.md#features)
 

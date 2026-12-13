@@ -22,7 +22,7 @@ What you expected to happen.
 
 ## Environment
 
-- **DevTool version**: (Help → About, or Settings)
+- **TapBento version**: (Help → About, or Settings)
 - **macOS version**: (e.g., 14.0)
 - **Installed via**: DMG / Homebrew
 

@@ -83,7 +83,7 @@ Start new work in its own folder in a few fields.
 
 ## Create from the clipboard
 
-Paste something you already have and let DevTool read the branch name from it.
+Paste something you already have and let TapBento read the branch name from it.
 
 - **Jira issue keys** such as `ABC-1234`
 - **GitHub pull request URLs**

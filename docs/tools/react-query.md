@@ -65,7 +65,7 @@ The buttons above the tabs change the query in your running app.
 
 For example, **Show loading** puts your app's spinner on screen. Click **Restore** to go back.
 
-<p align="center"><img src="../features/images/react-query-loading.webp" alt="The app showing a spinner while DevTool forces the query to load" width="900"></p>
+<p align="center"><img src="../features/images/react-query-loading.webp" alt="The app showing a spinner while TapBento forces the query to load" width="900"></p>
 
 ## 4. Find out why something fetched
 

@@ -16,7 +16,7 @@ Open the **Notes** tab, type, and press **Enter**.
 
 ### Or just paste
 
-Copy any text, then press **⌘V** anywhere over the DevTool window. It's saved as a note, and the **Notes** tab opens.
+Copy any text, then press **⌘V** anywhere over the TapBento window. It's saved as a note, and the **Notes** tab opens.
 
 > [!NOTE]
 > Pasting into a text field works as usual. Text like `[ABC-123] description` opens the new worktree form instead.
