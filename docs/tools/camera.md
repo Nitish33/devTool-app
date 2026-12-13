@@ -37,7 +37,7 @@ To add your own, open the **Camera** tool. Drop an image or a video there, click
 - **Remove the camera** takes it away again
 
 > [!NOTE]
-> Only an app opened from DevTool gets the camera. If you open it from the home screen, the camera is gone.
+> Only an app opened from TapBento gets the camera. If you open it from the home screen, the camera is gone.
 
 **On an Android emulator**, the picture goes on a wall in its virtual scene instead. Set the back camera to **Virtual Scene** in the emulator's settings, and the Camera tool explains how to walk up to it.
 

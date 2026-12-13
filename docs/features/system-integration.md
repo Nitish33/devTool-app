@@ -1,6 +1,6 @@
 # Working with macOS
 
-DevTool behaves like a Mac app.
+TapBento behaves like a Mac app.
 
 [← All features](../../README.md#features)
 
@@ -8,7 +8,7 @@ DevTool behaves like a Mac app.
 
 ## Spotlight
 
-Reach DevTool from anywhere.
+Reach TapBento from anywhere.
 
 - **`dev:<link name>`** opens a quick link
 - **`dev:task`** opens the Tasks tab with a new task ready

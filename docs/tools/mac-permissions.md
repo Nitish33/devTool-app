@@ -1,6 +1,6 @@
 # Mac permissions
 
-The macOS permissions DevTool needs.
+The macOS permissions TapBento needs.
 
 <p align="center"><img src="../features/images/mac-permissions.webp" alt="Mac permissions" width="720"></p>
 

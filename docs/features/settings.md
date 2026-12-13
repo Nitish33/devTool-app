@@ -1,6 +1,6 @@
 # Settings
 
-Make DevTool fit the way you work.
+Make TapBento fit the way you work.
 
 [← All features](../../README.md#features)
 
@@ -11,7 +11,7 @@ Make DevTool fit the way you work.
 Behaviour of the app itself.
 
 - **Auto-refresh interval** for the worktree list and PR status, or off
-- **Global shortcut:** record a key combination to show or hide DevTool from anywhere
+- **Global shortcut:** record a key combination to show or hide TapBento from anywhere
 - **Launch at startup** with the native macOS login item
 - **Check for updates** by hand, with the exact reason shown if the check fails
 

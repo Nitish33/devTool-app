@@ -20,7 +20,7 @@ Find what fills your disk and clear it safely.
 
 ## Mac permissions
 
-The macOS permissions DevTool needs.
+The macOS permissions TapBento needs.
 
 - **Status of each:** allowed, not allowed, or not checked, and what it is for
 - **Allow all** in one click
