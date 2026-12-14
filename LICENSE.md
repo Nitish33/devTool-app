@@ -1,14 +1,12 @@
 # Sidekito End-User License Agreement
 
-**This is a template. Have it reviewed by a lawyer licensed where you and your users are, before publishing — this is not legal advice.**
-
 Copyright © 2026 Nitish Prasad ("Licensor"). All rights reserved.
 
 This End-User License Agreement ("Agreement") governs your use of the Sidekito application ("Software"). By downloading, installing, or using the Software, you agree to be bound by this Agreement. If you do not agree, do not install or use the Software.
 
 ## 1. License grant
 
-Subject to your compliance with this Agreement, Licensor grants you a personal, non-exclusive, non-transferable, revocable license to install and use the Software for your own development work, free of charge [or: for the fee paid], on devices you own or control.
+Subject to your compliance with this Agreement, Licensor grants you a personal, non-exclusive, non-transferable, revocable license to install and use the Software for your own development work, free of charge, on devices you own or control.
 
 ## 2. Restrictions
 
@@ -43,7 +41,7 @@ This license terminates automatically if you breach any term of this Agreement. 
 
 ## 8. Governing law
 
-This Agreement is governed by the laws of <JURISDICTION>, without regard to its conflict-of-laws principles.
+This Agreement is governed by the laws of India, without regard to its conflict-of-laws principles.
 
 ## 9. Contact
 
